@@ -94,3 +94,7 @@ mollusk_husk:
   name: "Mollusk Husk"
   lore:
     - "&7The remains of a mollusk"
+shadow_key:
+  name: "Shadow Key"
+  lore:
+    - "&7Opens all Shadow Chests"

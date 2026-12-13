@@ -28,6 +28,7 @@ public class MaterialManager implements Listener {
     private final ItemRegistry itemRegistry=ItemRegistry.getInstance();
 
     public MaterialManager(Plugin plugin) {
+        Bukkit.getPluginManager().registerEvents(new ShadowKey(plugin), plugin);
 
         bulletKey = new NamespacedKey(plugin, "custom_item_id");
 

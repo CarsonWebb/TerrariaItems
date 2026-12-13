@@ -43,7 +43,7 @@ public class WeaponRecipes {
         registerBlowpipeRecipe();
         //registerMinisharkRecipe();
         registerSniperRifleRecipe();
-        registerHandgunRecipe();
+        //registerHandgunRecipe();
         registerMegasharkRecipe();
         registerNeedlerRecipe();
         registerPhoenixBlasterRecipe();

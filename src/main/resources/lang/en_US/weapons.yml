@@ -478,3 +478,13 @@ beam_sword:
   lore:
     - "&7Shoots a beam of light"
     - "&710 Meele Damage"
+muramasa:
+  name: "Muramasa"
+  lore:
+    - "&77 Melee Damage"
+magic_missile:
+  name: "Magic Missile"
+  lore:
+    - "&7Casts a controllable missile"
+    - "&78 Magic Damage"
+    - "&714 Mana"

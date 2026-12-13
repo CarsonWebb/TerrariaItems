@@ -32,8 +32,8 @@ public class AccessoryRecipes {
         registerBandOfRegenerationRecipe();
         //registerRedBalloonRecipe();
         //registerHorseshoeRecipe();
-        registerCobaltShieldRecipe();
-        registerCounterScarfRecipe();
+        //registerCobaltShieldRecipe();
+        //registerCounterScarfRecipe();
         registerNeptuneShellRecipe();
         //registerBezoarRecipe();
         registerBlindfoldRecipe();
