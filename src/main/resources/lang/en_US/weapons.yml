@@ -488,3 +488,14 @@ magic_missile:
     - "&7Casts a controllable missile"
     - "&78 Magic Damage"
     - "&714 Mana"
+aqua_scepter:
+  name: "Aqua Scepter"
+  lore:
+    - "&7Sprays out a shower of water"
+    - "&74 Magic Damage"
+    - "&77 Mana"
+blue_moon:
+  name: "Blue Moon"
+  lore:
+    - "&7Throws a blue flail"
+    - "&77 Melee Damage"

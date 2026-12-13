@@ -4,11 +4,16 @@ import me.carson.terrariaItems.accesoryFolder.accessories.*;
 import me.carson.terrariaItems.materialsFolder.materials.ShadowKey;
 import me.carson.terrariaItems.miscFolder.fishingRods.FiberglassFishingPole;
 import me.carson.terrariaItems.toolFolder.tools.MagicMirror;
+import me.carson.terrariaItems.toolFolder.tools.potions.MagicPowerPotion;
+import me.carson.terrariaItems.toolFolder.tools.potions.TitanPotion;
 import me.carson.terrariaItems.weaponsFolder.weapons.gunFolder.guns.Boomstick;
 import me.carson.terrariaItems.weaponsFolder.weapons.gunFolder.guns.Handgun;
+import me.carson.terrariaItems.weaponsFolder.weapons.magicFolder.magicWeapons.AquaScepter;
 import me.carson.terrariaItems.weaponsFolder.weapons.magicFolder.magicWeapons.MagicMissile;
+import me.carson.terrariaItems.weaponsFolder.weapons.meleeFolder.melee.BlueMoon;
 import me.carson.terrariaItems.weaponsFolder.weapons.meleeFolder.melee.Muramasa;
 import me.carson.terrariaItems.weaponsFolder.weapons.meleeFolder.melee.Starfury;
+import me.carson.terrariaItems.weaponsFolder.weapons.throwableFolder.throwablesFolder.Dynamite;
 import org.bukkit.Bukkit;
 import org.bukkit.Material;
 import org.bukkit.block.Container;
@@ -17,7 +22,9 @@ import org.bukkit.event.Listener;
 import org.bukkit.event.world.LootGenerateEvent;
 import org.bukkit.inventory.Inventory;
 import org.bukkit.inventory.ItemStack;
+import org.bukkit.inventory.meta.PotionMeta;
 import org.bukkit.plugin.Plugin;
+import org.bukkit.potion.PotionType;
 
 import java.util.ArrayList;
 import java.util.Collection;
@@ -33,44 +40,70 @@ public class DatapackLootHandler implements Listener {
     private final ArrayList<ItemStack> cabinPrimary=new ArrayList<>();
     private final ArrayList<ItemStack> dungeonPrimary=new ArrayList<>();
     private final ArrayList<ItemStack> dungeonSecondary=new ArrayList<>();
+    private final ArrayList<ItemStack> netherPotions=new ArrayList<>();
+    private final ArrayList<ItemStack> shadowSecondary=new ArrayList<>();
 
     public DatapackLootHandler(Plugin plugin){
         this.plugin=plugin;
 
+        ItemStack fireRes = new ItemStack(Material.POTION);
+        PotionMeta fireMeta = (PotionMeta) fireRes.getItemMeta();
+        fireMeta.setBasePotionType(PotionType.FIRE_RESISTANCE);
+        fireRes.setItemMeta(fireMeta);
+
+        ItemStack featherFall = new ItemStack(Material.POTION);
+        PotionMeta featherMeta = (PotionMeta) featherFall.getItemMeta();
+        featherMeta.setBasePotionType(PotionType.SLOW_FALLING);
+        featherFall.setItemMeta(featherMeta);
+
+        ItemStack invis = new ItemStack(Material.POTION);
+        PotionMeta invisMeta = (PotionMeta) invis.getItemMeta();
+        invisMeta.setBasePotionType(PotionType.INVISIBILITY);
+        invis.setItemMeta(invisMeta);
+
         skyIslandPrimary.addAll(Set.of(Starfury.getItem(plugin),RedBalloon.getItem(plugin),LuckyHorseshoe.getItem(plugin)));
         jungleShrinePrimary.addAll(Set.of(AnkletOfTheWind.getItem(plugin),Boomstick.getItem(plugin),FeralClaws.getItem(plugin),FiberglassFishingPole.getItem(plugin)));
         cabinPrimary.addAll(Set.of(BandOfRegeneration.getItem(plugin),MagicMirror.getItem(plugin),CloudInABottle.getItem(plugin),LavaCharm.getItem(plugin)));
-        dungeonPrimary.addAll(Set.of(CobaltShield.getItem(plugin), Handgun.getItem(plugin), Muramasa.getItem(plugin), MagicMissile.getItem(plugin)));
+        dungeonPrimary.addAll(Set.of(CobaltShield.getItem(plugin), Handgun.getItem(plugin), Muramasa.getItem(plugin), MagicMissile.getItem(plugin), AquaScepter.getItem(plugin), BlueMoon.getItem(plugin)));
         dungeonSecondary.addAll(Set.of(ShadowKey.getItem(plugin)));
+        netherPotions.addAll(Set.of(TitanPotion.getItem(plugin), MagicPowerPotion.getItem(plugin),fireRes,featherFall,invis));
 
         Bukkit.getPluginManager().registerEvents(this, plugin);
     }
 
     @EventHandler
-    public void onGenerateLoot(LootGenerateEvent e) {
-        String table= String.valueOf(e.getLootTable().getKey());
-        if (!(e.getInventoryHolder() instanceof Container c)) return;
+    public void onGenerateLoot(LootGenerateEvent event) {
+        String table= String.valueOf(event.getLootTable().getKey());
+        if (!(event.getInventoryHolder() instanceof Container c)) return;
 
         switch (table){
             case "ti_pack:chests/sky_island" -> {
-                addLoot(e.getLoot(),skyIslandPrimary);
+                addLoot(event.getLoot(),skyIslandPrimary);
             }
             case "ti_pack:chests/jungle_shrine" -> {
-                addLoot(e.getLoot(),jungleShrinePrimary);
+                addLoot(event.getLoot(),jungleShrinePrimary);
             }
             case "ti_pack:chests/underground_cabin" -> {
-                addLoot(e.getLoot(),cabinPrimary);
+                addLoot(event.getLoot(),cabinPrimary);
             }
             case "ti_pack:pots/nether_pot" -> {
-
+                if(Math.random()<0.05){
+                    addLoot(event.getLoot(),netherPotions);
+                }
             }
             case "ti_pack:chests/shadow_chest" -> {
-
+                if(Math.random()<0.33){
+                    event.getLoot().add(Dynamite.getItem(plugin));
+                }
+                if(Math.random()<0.66){
+                    addLoot(event.getLoot(),netherPotions);
+                    addLoot(event.getLoot(),netherPotions);
+                }
             }
             case "minecraft:chests/simple_dungeon","minecraft:chests/trial_chambers/corridor","minecraft:chests/trial_chambers/entrance","minecraft:chests/trial_chambers/reward"->{
-                addLoot(e.getLoot(),dungeonPrimary);
+                addLoot(event.getLoot(),dungeonPrimary);
                 if(Math.random()<0.33){
-                    addLoot(e.getLoot(),dungeonSecondary);
+                    addLoot(event.getLoot(),dungeonSecondary);
                 }
             }
         }
@@ -79,15 +112,6 @@ public class DatapackLootHandler implements Listener {
     private ItemStack getRandom(ArrayList<ItemStack> list) {
         int rand = ThreadLocalRandom.current().nextInt(list.size());
         return list.get(rand).clone();
-    }
-
-    private void swapLoot(List<ItemStack> loot, ArrayList<ItemStack> itemList) {
-        for (int i = 0; i < loot.size(); i++) {
-            ItemStack stack = loot.get(i);
-            if (stack != null && stack.getType() == Material.GOLD_INGOT) {
-                loot.set(i, getRandom(itemList));
-            }
-        }
     }
 
     private void addLoot(List<ItemStack> loot, ArrayList<ItemStack> itemList){
