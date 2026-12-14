@@ -6,9 +6,11 @@ import me.carson.terrariaItems.miscFolder.fishingRods.FiberglassFishingPole;
 import me.carson.terrariaItems.toolFolder.tools.MagicMirror;
 import me.carson.terrariaItems.toolFolder.tools.potions.MagicPowerPotion;
 import me.carson.terrariaItems.toolFolder.tools.potions.TitanPotion;
+import me.carson.terrariaItems.weaponsFolder.weapons.bowFolder.bows.HellwingBow;
 import me.carson.terrariaItems.weaponsFolder.weapons.gunFolder.guns.Boomstick;
 import me.carson.terrariaItems.weaponsFolder.weapons.gunFolder.guns.Handgun;
 import me.carson.terrariaItems.weaponsFolder.weapons.magicFolder.magicWeapons.AquaScepter;
+import me.carson.terrariaItems.weaponsFolder.weapons.magicFolder.magicWeapons.Flamelash;
 import me.carson.terrariaItems.weaponsFolder.weapons.magicFolder.magicWeapons.MagicMissile;
 import me.carson.terrariaItems.weaponsFolder.weapons.meleeFolder.melee.BlueMoon;
 import me.carson.terrariaItems.weaponsFolder.weapons.meleeFolder.melee.Muramasa;
@@ -41,6 +43,7 @@ public class DatapackLootHandler implements Listener {
     private final ArrayList<ItemStack> dungeonPrimary=new ArrayList<>();
     private final ArrayList<ItemStack> dungeonSecondary=new ArrayList<>();
     private final ArrayList<ItemStack> netherPotions=new ArrayList<>();
+    private final ArrayList<ItemStack> shadowPrimary=new ArrayList<>();
     private final ArrayList<ItemStack> shadowSecondary=new ArrayList<>();
 
     public DatapackLootHandler(Plugin plugin){
@@ -67,6 +70,7 @@ public class DatapackLootHandler implements Listener {
         dungeonPrimary.addAll(Set.of(CobaltShield.getItem(plugin), Handgun.getItem(plugin), Muramasa.getItem(plugin), MagicMissile.getItem(plugin), AquaScepter.getItem(plugin), BlueMoon.getItem(plugin)));
         dungeonSecondary.addAll(Set.of(ShadowKey.getItem(plugin)));
         netherPotions.addAll(Set.of(TitanPotion.getItem(plugin), MagicPowerPotion.getItem(plugin),fireRes,featherFall,invis));
+        shadowPrimary.addAll(Set.of(Flamelash.getItem(plugin), HellwingBow.getItem(plugin)));
 
         Bukkit.getPluginManager().registerEvents(this, plugin);
     }
@@ -74,7 +78,6 @@ public class DatapackLootHandler implements Listener {
     @EventHandler
     public void onGenerateLoot(LootGenerateEvent event) {
         String table= String.valueOf(event.getLootTable().getKey());
-        if (!(event.getInventoryHolder() instanceof Container c)) return;
 
         switch (table){
             case "ti_pack:chests/sky_island" -> {
@@ -87,11 +90,10 @@ public class DatapackLootHandler implements Listener {
                 addLoot(event.getLoot(),cabinPrimary);
             }
             case "ti_pack:pots/nether_pot" -> {
-                if(Math.random()<0.05){
-                    addLoot(event.getLoot(),netherPotions);
-                }
+                swapLoot(event.getLoot(),netherPotions);
             }
             case "ti_pack:chests/shadow_chest" -> {
+                addLoot(event.getLoot(),shadowPrimary);
                 if(Math.random()<0.33){
                     event.getLoot().add(Dynamite.getItem(plugin));
                 }
@@ -105,6 +107,15 @@ public class DatapackLootHandler implements Listener {
                 if(Math.random()<0.33){
                     addLoot(event.getLoot(),dungeonSecondary);
                 }
+            }
+        }
+    }
+
+    private void swapLoot(List<ItemStack> loot, ArrayList<ItemStack> itemList) {
+        for (int i = 0; i < loot.size(); i++) {
+            ItemStack stack = loot.get(i);
+            if (stack != null && stack.getType() == Material.BRICK) {
+                loot.set(i, getRandom(itemList));
             }
         }
     }

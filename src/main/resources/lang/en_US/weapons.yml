@@ -499,3 +499,15 @@ blue_moon:
   lore:
     - "&7Throws a blue flail"
     - "&77 Melee Damage"
+flamelash:
+  name: "Flamelash"
+  lore:
+    - "&7Summons a controllable ball of fire"
+    - "&710 Magic Damage"
+    - "&721 Mana"
+hellwing_bow:
+  name: "Hellwing Bow"
+  lore:
+    - "&7Wooden arrows turn into"
+    - "&7flaming bats"
+    - "&76 Ranged Damage"
