@@ -521,3 +521,9 @@ rainbow_rod:
     - "&7Casts a controllable rainbow"
     - "&715 Damage"
     - "&721 Mana"
+flower_of_fire:
+  name: "Flower Of Fire"
+  lore:
+    - "&7Throws balls of fire"
+    - "&77 Magic Damage"
+    - "&79 Mana"
