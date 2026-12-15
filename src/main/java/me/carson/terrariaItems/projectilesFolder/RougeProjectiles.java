@@ -142,14 +142,12 @@ public abstract class RougeProjectiles {
                 }
                 if(result.getHitEntity()!=null){
                     if(result.getHitEntity() instanceof LivingEntity target){
-                        int temp= target.getMaximumNoDamageTicks();
                         if(target.getType()!=EntityType.PLAYER){
-                            target.setMaximumNoDamageTicks(0);
+                            target.setNoDamageTicks(0);
                         }
                         DamageSource source = DamageSource.builder(damageType).withCausingEntity(player).withDirectEntity(player).build();
                         target.damage((damage+weaponDamage+getStealthDamage(weaponDamage+damage,currentStealth)),source);
                         hitEntityEffect(target,player);
-                        target.setMaximumNoDamageTicks(temp);
                         hitEntities.add(target);
                     }
                     if(enemiesHit[0] >=peirce) {
@@ -236,14 +234,12 @@ public abstract class RougeProjectiles {
                 }
                 if(result.getHitEntity()!=null){
                     if(result.getHitEntity() instanceof LivingEntity target){
-                        int temp= target.getMaximumNoDamageTicks();
                         if(target.getType()!=EntityType.PLAYER){
-                            target.setMaximumNoDamageTicks(0);
+                            target.setNoDamageTicks(0);
                         }
                         DamageSource source = DamageSource.builder(damageType).withCausingEntity(player).withDirectEntity(player).build();
                         target.damage((damage+weaponDamage+getStealthDamage(weaponDamage+damage,currentStealth)),source);
                         hitEntityEffect(target,player);
-                        target.setMaximumNoDamageTicks(temp);
                         hitEntities.add(target);
                     }
                     if(enemiesHit[0] >=peirce) {
@@ -559,14 +555,12 @@ public abstract class RougeProjectiles {
             if(result!=null){
                 if(result.getHitEntity()!=null){
                     if(result.getHitEntity() instanceof LivingEntity target){
-                        int temp= target.getMaximumNoDamageTicks();
                         if(target.getType()!=EntityType.PLAYER){
-                            target.setMaximumNoDamageTicks(0);
+                            target.setNoDamageTicks(0);
                         }
                         DamageSource source = DamageSource.builder(damageType).withCausingEntity(player).withDirectEntity(player).build();
                         target.damage((damage+weaponDamage+getStealthDamage(weaponDamage+damage,currentStealth)),source);
                         hitEntityEffect(target,player);
-                        target.setMaximumNoDamageTicks(temp);
                         hitEntities.add(target);
                     }
                     if(enemiesHit[0] >=peirce) {
@@ -652,14 +646,12 @@ public abstract class RougeProjectiles {
                 }
                 if(result.getHitEntity()!=null){
                     if(result.getHitEntity() instanceof LivingEntity target){
-                        int temp= target.getMaximumNoDamageTicks();
                         if(target.getType()!=EntityType.PLAYER){
-                            target.setMaximumNoDamageTicks(0);
+                            target.setNoDamageTicks(0);
                         }
                         DamageSource source = DamageSource.builder(damageType).withCausingEntity(player).withDirectEntity(player).build();
                         target.damage((damage+weaponDamage+getStealthDamage(weaponDamage+damage,currentStealth)),source);
                         hitEntityEffect(target,player);
-                        target.setMaximumNoDamageTicks(temp);
                         if(isStealthStrike){
                             target.setFireTicks(100);
                         }
@@ -756,14 +748,12 @@ public abstract class RougeProjectiles {
                 }
                 if(result.getHitEntity()!=null){
                     if(result.getHitEntity() instanceof LivingEntity target){
-                        int temp= target.getMaximumNoDamageTicks();
                         if(target.getType()!=EntityType.PLAYER){
-                            target.setMaximumNoDamageTicks(0);
+                            target.setNoDamageTicks(0);
                         }
                         DamageSource source = DamageSource.builder(damageType).withCausingEntity(player).withDirectEntity(player).build();
                         target.damage((damage+weaponDamage+getStealthDamage(weaponDamage+damage,currentStealth)),source);
                         hitEntityEffect(target,player);
-                        target.setMaximumNoDamageTicks(temp);
                         hitEntities.add(target);
                     }
                 }
@@ -814,14 +804,12 @@ public abstract class RougeProjectiles {
                 }
                 if(result.getHitEntity()!=null){
                     if(result.getHitEntity() instanceof LivingEntity target){
-                        int temp= target.getMaximumNoDamageTicks();
                         if(target.getType()!=EntityType.PLAYER){
-                            target.setMaximumNoDamageTicks(0);
+                            target.setNoDamageTicks(0);
                         }
                         DamageSource source = DamageSource.builder(damageType).withCausingEntity(player).withDirectEntity(player).build();
                         target.damage((damage+weaponDamage+getStealthDamage(weaponDamage+damage,currentStealth)),source);
                         hitEntityEffect(target,player);
-                        target.setMaximumNoDamageTicks(temp);
                         hitEntities.add(target);
                     }
                 }
@@ -865,10 +853,10 @@ public abstract class RougeProjectiles {
         proj.setTeleportDuration(2);
         proj.setInterpolationDelay(-1);
         faceDirection(proj, ghostDir);
-        moveEnchantedAxeGhost(player, duration, proj, ghostDir, spinSpeed, currentStealth);
+        moveEnchantedAxeGhost(player, duration, proj, ghostDir, spinSpeed, currentStealth,speed);
     }
 
-    private void moveEnchantedAxeGhost(Player player,float duration,ItemDisplay proj, Vector dir,float spinSpeed,double currentStealth){
+    private void moveEnchantedAxeGhost(Player player,float duration,ItemDisplay proj, Vector dir,float spinSpeed,double currentStealth,float speed){
         final int[] tick = {0};
         final int[] enemiesHit = {0};
         final Vector[] direction = {dir};
@@ -890,7 +878,7 @@ public abstract class RougeProjectiles {
             if(tick[0]>=5){
                 LivingEntity homing=getClosestEntity(proj,player,10);
                 if(homing!=null){
-                    direction[0]=vectorBetween(proj,homing).normalize().multiply(1);
+                    direction[0]=vectorBetween(proj,homing).normalize().multiply(speed);
                 }
             }
 
@@ -903,14 +891,12 @@ public abstract class RougeProjectiles {
             if(result!=null){
                 if(result.getHitEntity()!=null){
                     if(result.getHitEntity() instanceof LivingEntity target){
-                        int temp= target.getMaximumNoDamageTicks();
                         if(target.getType()!=EntityType.PLAYER){
-                            target.setMaximumNoDamageTicks(0);
+                            target.setNoDamageTicks(0);
                         }
                         DamageSource source = DamageSource.builder(damageType).withCausingEntity(player).withDirectEntity(player).build();
                         target.damage((damage+getStealthDamage(damage,currentStealth)),source);
                         hitEntityEffect(target,player);
-                        target.setMaximumNoDamageTicks(temp);
                     }
                     if(enemiesHit[0] >=peirce) {
                         proj.remove();

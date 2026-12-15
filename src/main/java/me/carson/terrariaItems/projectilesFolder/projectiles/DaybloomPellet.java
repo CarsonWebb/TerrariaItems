@@ -59,7 +59,7 @@ public class DaybloomPellet extends Projectile {
         proj.setTeleportDuration(2);
         proj.setInterpolationDelay(-1);
         faceDirection(proj, dir);
-        moveProj(player,weaponDamage,duration,proj,dir);
+        moveProj(player,weaponDamage,duration,proj,dir,speed);
     }
 
     public void shootPellets(Player player,float  speed,float damage,float spread,float duration){

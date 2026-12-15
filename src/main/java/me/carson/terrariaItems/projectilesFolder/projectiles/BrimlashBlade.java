@@ -98,10 +98,11 @@ public class BrimlashBlade extends Projectile {
                 }
                 if(result.getHitEntity()!=null){
                     if(result.getHitEntity() instanceof LivingEntity target){
-                        target.setMaximumNoDamageTicks(0);
+                        if (target.getType() != EntityType.PLAYER) {
+                            target.setNoDamageTicks(0);
+                        }
                         target.damage((damage+weaponDamage),source);
                         hitEntityEffect(target,player);
-                        target.setMaximumNoDamageTicks(20);
                         hitEntities.add(target);
                     }
                 }
@@ -192,10 +193,11 @@ public class BrimlashBlade extends Projectile {
                 }
                 if(result.getHitEntity()!=null){
                     if(result.getHitEntity() instanceof LivingEntity target){
-                        target.setMaximumNoDamageTicks(0);
+                        if (target.getType() != EntityType.PLAYER) {
+                            target.setNoDamageTicks(0);
+                        }
                         target.damage(damage+weaponDamage,source);
                         hitEntityEffect(target,player);
-                        target.setMaximumNoDamageTicks(20);
                         proj.remove();
                         task.cancel();
                         return;

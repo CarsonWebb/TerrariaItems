@@ -118,6 +118,8 @@ public class WeaponManager implements Listener {
         weaponList.put("BlueMoon",new BlueMoon(plugin));
         weaponList.put("Flamelash",new Flamelash(plugin));
         weaponList.put("HellwingBow",new HellwingBow(plugin));
+        weaponList.put("NightsEdge",new NightsEdge(plugin));
+        weaponList.put("RainbowRod",new RainbowRod(plugin));
 
         itemRegistry.addFromWeapon(weaponList);
         Bukkit.getPluginManager().registerEvents(this, plugin);

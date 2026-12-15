@@ -26,7 +26,7 @@ public class VampireKnives extends Sword {
 
     @Override
     public void rightActivate(Player player) {
-
+        leftActivate(player);
     }
 
 }

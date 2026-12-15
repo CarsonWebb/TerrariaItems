@@ -250,7 +250,7 @@ volcano:
   name: "Volcano"
   lore:
     - "&7It's made out of fire!"
-    - "&715 Melee Damage"
+    - "&712 Melee Damage"
 blood_rain_bow:
   name: "Blood Rain Bow"
   lore:
@@ -511,3 +511,13 @@ hellwing_bow:
     - "&7Wooden arrows turn into"
     - "&7flaming bats"
     - "&76 Ranged Damage"
+nights_edge:
+  name: "Night's Edge"
+  lore:
+    - "&712 Melee Damage"
+rainbow_rod:
+  name: "Rainbow Rod"
+  lore:
+    - "&7Casts a controllable rainbow"
+    - "&715 Damage"
+    - "&721 Mana"

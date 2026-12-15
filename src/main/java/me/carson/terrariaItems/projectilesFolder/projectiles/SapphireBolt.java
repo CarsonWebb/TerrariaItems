@@ -69,7 +69,7 @@ public class SapphireBolt extends Projectile {
         projRight.setTeleportDuration(2);
         projRight.setInterpolationDelay(-1);
         faceDirection(projRight, dir);
-        moveProj(player,weaponDamage,duration,projRight,dir);
+        moveProj(player,weaponDamage,duration,projRight,dir,speed);
 
         projLeft.setItemStack(item);
         NamespacedKey keyLeft = new NamespacedKey(plugin, id);
@@ -78,7 +78,7 @@ public class SapphireBolt extends Projectile {
         projLeft.setTeleportDuration(2);
         projLeft.setInterpolationDelay(-1);
         faceDirection(projLeft, dir);
-        moveProj(player,weaponDamage,duration,projLeft,dir);
+        moveProj(player,weaponDamage,duration,projLeft,dir,speed);
     }
 
 }

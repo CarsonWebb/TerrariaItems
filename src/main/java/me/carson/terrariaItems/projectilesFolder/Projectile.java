@@ -76,7 +76,7 @@ public abstract class Projectile implements Listener {
         proj.setTeleportDuration(2);
         proj.setInterpolationDelay(-1);
         faceDirection(proj, dir);
-        moveProj(player,weaponDamage,duration,proj,dir);
+        moveProj(player,weaponDamage,duration,proj,dir,speed);
     }
 
     public void createFallingProjectile(Player player,float speed,float weaponDamage, float spread,float duration,float height,Location location){
@@ -106,11 +106,11 @@ public abstract class Projectile implements Listener {
         proj.setTeleportDuration(2);
         proj.setInterpolationDelay(-1);
         faceDirection(proj, dir);
-        moveProj(player,weaponDamage,duration,proj,dir);
+        moveProj(player,weaponDamage,duration,proj,dir,speed);
 
     }
 
-    public void moveProj(Player player,float weaponDamage,float duration,ItemDisplay proj, Vector dir){
+    public void moveProj(Player player,float weaponDamage,float duration,ItemDisplay proj, Vector dir,float speed){
         final int[] tick = {0};
         final int[] enemiesHit = {0};
         final int[] blocksBounced = {0};
@@ -134,7 +134,7 @@ public abstract class Projectile implements Listener {
                 if(homingDistance>0){
                     LivingEntity homing=getClosestEntity(proj,player,hitEntities,homingDistance);
                     if(homing!=null){
-                        direction[0]=vectorBetween(proj,homing).normalize().multiply(1);
+                        direction[0]=vectorBetween(proj,homing).normalize().multiply(speed);
                     }
                 }
             }
@@ -163,14 +163,12 @@ public abstract class Projectile implements Listener {
                 }
                 if(result.getHitEntity()!=null){
                     if(result.getHitEntity() instanceof LivingEntity target){
-                        int temp= target.getMaximumNoDamageTicks();
                         if(target.getType()!=EntityType.PLAYER){
-                            target.setMaximumNoDamageTicks(0);
+                            target.setNoDamageTicks(0);
                         }
                         DamageSource source = DamageSource.builder(damageType).withCausingEntity(player).withDirectEntity(player).build();
                         target.damage((damage+weaponDamage),source);
                         hitEntityEffect(target,player);
-                        target.setMaximumNoDamageTicks(temp);
                         hitEntities.add(target);
                     }
                     if(enemiesHit[0] >=peirce) {
@@ -274,14 +272,12 @@ public abstract class Projectile implements Listener {
                 }
                 if(result.getHitEntity()!=null){
                     if(result.getHitEntity() instanceof LivingEntity target){
-                        int temp= target.getMaximumNoDamageTicks();
                         if(target.getType()!=EntityType.PLAYER){
-                            target.setMaximumNoDamageTicks(0);
+                            target.setNoDamageTicks(0);
                         }
                         DamageSource source = DamageSource.builder(damageType).withCausingEntity(player).withDirectEntity(player).build();
                         target.damage((damage+weaponDamage),source);
                         hitEntityEffect(target,player);
-                        target.setMaximumNoDamageTicks(temp);
                         hitEntities.add(target);
                     }
                     if(enemiesHit[0] >=peirce) {

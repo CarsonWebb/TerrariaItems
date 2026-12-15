@@ -95,14 +95,12 @@ public class WaterStream extends Projectile {
                 }
                 if(result.getHitEntity()!=null){
                     if(result.getHitEntity() instanceof LivingEntity target){
-                        int temp= target.getMaximumNoDamageTicks();
                         if(target.getType()!=EntityType.PLAYER){
-                            target.setMaximumNoDamageTicks(0);
+                            target.setNoDamageTicks(0);
                         }
                         DamageSource source = DamageSource.builder(damageType).withCausingEntity(player).withDirectEntity(player).build();
                         target.damage((damage),source);
                         hitEntityEffect(target,player);
-                        target.setMaximumNoDamageTicks(temp);
                         hitEntities.add(target);
                     }
                     if(enemiesHit[0] >=peirce) {

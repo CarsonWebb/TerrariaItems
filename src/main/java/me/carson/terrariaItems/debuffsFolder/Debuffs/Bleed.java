@@ -39,11 +39,9 @@ public class Bleed extends Debuff{
             }
             tick[0]++;
             if(tick[0]%20==0){
-                int temp= target.getMaximumNoDamageTicks();
-                target.setMaximumNoDamageTicks(0);
+                target.setNoDamageTicks(0);
                 DamageSource source = DamageSource.builder(DamageType.MAGIC).build();
                 target.damage(1,source);
-                target.setMaximumNoDamageTicks(temp);
             }
             if (tick[0] >= duration) {
                 removeDebuff(target,this);

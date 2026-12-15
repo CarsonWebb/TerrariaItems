@@ -21,6 +21,7 @@ import java.util.UUID;
 public class MagicMissileProjectile extends Projectile {
 
     private static final HashMap<UUID, ItemDisplay> missileMap = new HashMap<>();
+    private final float speed=1f;
 
     public MagicMissileProjectile(Plugin plugin) {
         super(plugin, 8,  "magic_missile_projectile", "MagicMissileProjectile",0,0, DamageType.LIGHTNING_BOLT,new Particle.DustOptions(Color.fromRGB(0, 150, 255), 1f),0);
@@ -40,7 +41,7 @@ public class MagicMissileProjectile extends Projectile {
         return missileMap.get(player.getUniqueId())!=null;
     }
 
-    public void fireMissile(Player player,float speed,float duration){
+    public void fireMissile(Player player,float duration){
         if(missileExists(player)){
             return;
         }
@@ -91,7 +92,7 @@ public class MagicMissileProjectile extends Projectile {
                 return;
             }
 
-            direction[0]=getVector(proj.getLocation(),getDestination(player,proj)).normalize().multiply(1);
+            direction[0]=getVector(proj.getLocation(),getDestination(player,proj)).normalize().multiply(speed);
 
             //block handling
             Location now = proj.getLocation();
@@ -110,14 +111,12 @@ public class MagicMissileProjectile extends Projectile {
                 }
                 if(result.getHitEntity()!=null){
                     if(result.getHitEntity() instanceof LivingEntity target){
-                        int temp= target.getMaximumNoDamageTicks();
                         if(target.getType()!=EntityType.PLAYER){
-                            target.setMaximumNoDamageTicks(0);
+                            target.setNoDamageTicks(0);
                         }
                         DamageSource source = DamageSource.builder(damageType).withCausingEntity(player).withDirectEntity(player).build();
                         target.damage((damage),source);
                         hitEntityEffect(target,player);
-                        target.setMaximumNoDamageTicks(temp);
                         proj.remove();
                         missileMap.remove(player.getUniqueId());
                         task.cancel();

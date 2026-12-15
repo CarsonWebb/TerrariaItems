@@ -2,10 +2,7 @@ package me.carson.terrariaItems.recipeManagers;
 
 import me.carson.terrariaItems.handlers.CustomRecipeManager;
 import me.carson.terrariaItems.materialsFolder.materials.*;
-import me.carson.terrariaItems.materialsFolder.materials.souls.SoulOfFright;
-import me.carson.terrariaItems.materialsFolder.materials.souls.SoulOfLight;
-import me.carson.terrariaItems.materialsFolder.materials.souls.SoulOfMight;
-import me.carson.terrariaItems.materialsFolder.materials.souls.SoulOfNight;
+import me.carson.terrariaItems.materialsFolder.materials.souls.*;
 import me.carson.terrariaItems.weaponsFolder.weapons.bowFolder.bows.*;
 import me.carson.terrariaItems.weaponsFolder.weapons.gunFolder.guns.*;
 import me.carson.terrariaItems.weaponsFolder.weapons.magicFolder.magicWeapons.*;
@@ -14,6 +11,7 @@ import me.carson.terrariaItems.weaponsFolder.weapons.rougeFolder.rogue.*;
 import me.carson.terrariaItems.weaponsFolder.weapons.throwableFolder.throwablesFolder.*;
 import org.bukkit.Material;
 import org.bukkit.NamespacedKey;
+import org.bukkit.block.data.type.Light;
 import org.bukkit.inventory.*;
 import org.bukkit.inventory.meta.ItemMeta;
 import org.bukkit.inventory.recipe.CraftingBookCategory;
@@ -98,7 +96,35 @@ public class WeaponRecipes {
         registerBrimbladeRecipe();
         registerCrystallineRecipe();
         registerPrismallineRecipe();
+        registerNightsEdgeRecipe();
+        registerRainbowRodRecipe();
     }
+
+    private void registerRainbowRodRecipe(){
+        ItemStack item= RainbowRod.getItem(plugin);
+        NamespacedKey key = new NamespacedKey(plugin, "hm_RainbowRod");
+        ShapedRecipe recipe = new ShapedRecipe(key, item);
+        recipe.shape("SSG","LBS","BLS");
+        recipe.setIngredient('B',new RecipeChoice.ExactChoice(new ItemStack(Material.BLAZE_ROD)));
+        recipe.setIngredient('G',new RecipeChoice.ExactChoice(new ItemStack(Material.GLASS)));
+        recipe.setIngredient('S',new RecipeChoice.ExactChoice(SoulOfSight.getItem(plugin)));
+        recipe.setIngredient('L',new RecipeChoice.ExactChoice(SoulOfLight.getItem(plugin)));
+        recipe.setCategory(CraftingBookCategory.EQUIPMENT);
+        recipeManager.register(recipe);
+    }
+
+    private void registerNightsEdgeRecipe(){
+        ItemStack item= NightsEdge.getItem(plugin);
+        NamespacedKey key = new NamespacedKey(plugin, "pre_NightsEdge");
+        ShapelessRecipe recipe = new ShapelessRecipe(key, item);
+        recipe.addIngredient(new RecipeChoice.ExactChoice(Muramasa.getItem(plugin)));
+        recipe.addIngredient(new RecipeChoice.ExactChoice(BladeOfGrass.getItem(plugin)));
+        recipe.addIngredient(new RecipeChoice.ExactChoice(Volcano.getItem(plugin)));
+        recipe.addIngredient(new RecipeChoice.ExactChoice(LightsBane.getItem(plugin)));
+        recipe.setCategory(CraftingBookCategory.EQUIPMENT);
+        recipeManager.register(recipe);
+    }
+
 
     private void registerPrismallineRecipe(){
         ItemStack item= Prismalline.getItem(plugin);

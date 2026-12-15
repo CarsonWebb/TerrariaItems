@@ -20,6 +20,7 @@ import java.util.UUID;
 public class FlamelashProjectile extends Projectile {
 
     private static final HashMap<UUID, ItemDisplay> flamelashMap = new HashMap<>();
+    private final float speed=1.5f;
 
     public FlamelashProjectile(Plugin plugin) {
         super(plugin, 10,  "flamelash_projectile", "FlamelashProjectile",1,0, DamageType.LIGHTNING_BOLT,new Particle.DustOptions(Color.fromRGB(253, 91, 3), 1f),0);
@@ -41,7 +42,7 @@ public class FlamelashProjectile extends Projectile {
         return flamelashMap.get(player.getUniqueId())!=null;
     }
 
-    public void fireFlamelash(Player player,float speed,float duration){
+    public void fireFlamelash(Player player,float duration){
         if(missileExists(player)){
             return;
         }
@@ -99,7 +100,7 @@ public class FlamelashProjectile extends Projectile {
                 hitEntities.clear();
             }
 
-            direction[0]=getVector(proj.getLocation(),getDestination(player,proj)).normalize().multiply(1);
+            direction[0]=getVector(proj.getLocation(),getDestination(player,proj)).normalize().multiply(speed);
 
             //block handling
             Location now = proj.getLocation();
@@ -118,14 +119,12 @@ public class FlamelashProjectile extends Projectile {
                 }
                 if(result.getHitEntity()!=null){
                     if(result.getHitEntity() instanceof LivingEntity target){
-                        int temp= target.getMaximumNoDamageTicks();
-                        if(target.getType()!=EntityType.PLAYER){
-                            target.setMaximumNoDamageTicks(0);
+                        if (target.getType() != EntityType.PLAYER) {
+                            target.setNoDamageTicks(0);
                         }
                         DamageSource source = DamageSource.builder(damageType).withCausingEntity(player).withDirectEntity(player).build();
                         target.damage((damage),source);
                         hitEntityEffect(target,player);
-                        target.setMaximumNoDamageTicks(temp);
                         hitEntities.add(target);
                         lastHit[0]=tick[0];
                     }
