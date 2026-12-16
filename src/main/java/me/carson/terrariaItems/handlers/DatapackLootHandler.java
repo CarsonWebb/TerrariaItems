@@ -16,6 +16,7 @@ import me.carson.terrariaItems.weaponsFolder.weapons.magicFolder.magicWeapons.Ma
 import me.carson.terrariaItems.weaponsFolder.weapons.meleeFolder.melee.BlueMoon;
 import me.carson.terrariaItems.weaponsFolder.weapons.meleeFolder.melee.Muramasa;
 import me.carson.terrariaItems.weaponsFolder.weapons.meleeFolder.melee.Starfury;
+import me.carson.terrariaItems.weaponsFolder.weapons.meleeFolder.melee.Sunfury;
 import me.carson.terrariaItems.weaponsFolder.weapons.throwableFolder.throwablesFolder.Dynamite;
 import org.bukkit.Bukkit;
 import org.bukkit.Material;
@@ -71,7 +72,7 @@ public class DatapackLootHandler implements Listener {
         dungeonPrimary.addAll(Set.of(CobaltShield.getItem(plugin), Handgun.getItem(plugin), Muramasa.getItem(plugin), MagicMissile.getItem(plugin), AquaScepter.getItem(plugin), BlueMoon.getItem(plugin)));
         dungeonSecondary.addAll(Set.of(ShadowKey.getItem(plugin)));
         netherPotions.addAll(Set.of(TitanPotion.getItem(plugin), MagicPowerPotion.getItem(plugin),fireRes,featherFall,invis));
-        shadowPrimary.addAll(Set.of(Flamelash.getItem(plugin), HellwingBow.getItem(plugin), FlowerOfFire.getItem(plugin)));
+        shadowPrimary.addAll(Set.of(Flamelash.getItem(plugin), HellwingBow.getItem(plugin), FlowerOfFire.getItem(plugin), Sunfury.getItem(plugin)));
 
         Bukkit.getPluginManager().registerEvents(this, plugin);
     }
