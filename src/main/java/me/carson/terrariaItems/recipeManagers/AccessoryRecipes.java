@@ -27,7 +27,7 @@ public class AccessoryRecipes {
     }
 
     public void registerRecipes() {
-        registerAgletRecipe();
+        //registerAgletRecipe();
         registerObsidianSkullRecipe();
         registerBandOfRegenerationRecipe();
         //registerRedBalloonRecipe();

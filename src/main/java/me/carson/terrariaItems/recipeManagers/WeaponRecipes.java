@@ -38,7 +38,7 @@ public class WeaponRecipes {
         registerSnowballCannonRecipe();
         registerBladeOfGrassRecipe();
         registerIceBladeRecipe();
-        registerBlowpipeRecipe();
+        //registerBlowpipeRecipe();
         //registerMinisharkRecipe();
         registerSniperRifleRecipe();
         //registerHandgunRecipe();
@@ -77,7 +77,7 @@ public class WeaponRecipes {
         //registerDynamiteRecipe();
         //registerTNTRecipe();
         registerSpikyBallRecipe();
-        registerWandOfSparkingRecipe();
+        //registerWandOfSparkingRecipe();
         registerIronFranciscaRecipe();
         registerConsecratedWaterRecipe();
         registerDesecratedWaterRecipe();
@@ -98,6 +98,18 @@ public class WeaponRecipes {
         registerPrismallineRecipe();
         registerNightsEdgeRecipe();
         registerRainbowRodRecipe();
+        registerFlamingMaceRecipe();
+    }
+
+    private void registerFlamingMaceRecipe(){
+        ItemStack item= FlamingMace.getItem(plugin);
+        NamespacedKey key = new NamespacedKey(plugin, "pre_FlamingMace");
+        ShapedRecipe recipe = new ShapedRecipe(key, item);
+        recipe.shape("TTT","TMT","TTT");
+        recipe.setIngredient('T',new RecipeChoice.ExactChoice(new ItemStack(Material.TORCH)));
+        recipe.setIngredient('M',new RecipeChoice.ExactChoice(Mace.getItem(plugin)));
+        recipe.setCategory(CraftingBookCategory.EQUIPMENT);
+        recipeManager.register(recipe);
     }
 
     private void registerRainbowRodRecipe(){

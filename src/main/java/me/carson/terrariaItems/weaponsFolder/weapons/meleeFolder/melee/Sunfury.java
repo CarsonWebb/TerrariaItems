@@ -28,7 +28,7 @@ public class Sunfury extends Sword {
     public static ItemStack getItem(Plugin plugin) {
         ItemStack item=new Sunfury(plugin).createItem();
         ItemMeta meta= item.getItemMeta();
-        meta.addAttributeModifier(Attribute.ATTACK_DAMAGE,new AttributeModifier(new NamespacedKey(plugin,"attack"),6, AttributeModifier.Operation.ADD_NUMBER, EquipmentSlotGroup.MAINHAND));
+        meta.addAttributeModifier(Attribute.ATTACK_DAMAGE,new AttributeModifier(new NamespacedKey(plugin,"attack"),9, AttributeModifier.Operation.ADD_NUMBER, EquipmentSlotGroup.MAINHAND));
         item.setItemMeta(meta);
         return item;
     }

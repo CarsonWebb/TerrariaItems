@@ -74,7 +74,7 @@ public class CustomZombies extends CustomEnemy implements Listener {
                 spawnGnome(zombie);
                 return;
             }
-            if((getMoonPhase(zombie.getWorld())==0)&&rand<0.7){
+            if((getMoonPhase(zombie.getWorld())==0)&&rand<0.7&&isNight(zombie.getWorld())){
                 spawnWerewolf(zombie);
                 return;
             }

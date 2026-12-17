@@ -4,6 +4,7 @@ import me.carson.terrariaItems.TILangManager;
 import me.carson.terrariaItems.enemyProjectilesFolder.EnemyProjectile;
 import me.carson.terrariaItems.handlers.WorldDataHandler;
 import org.bukkit.Bukkit;
+import org.bukkit.World;
 import org.bukkit.entity.LivingEntity;
 import org.bukkit.entity.Player;
 import org.bukkit.plugin.Plugin;
@@ -41,6 +42,11 @@ public abstract class CustomEnemy {
 
             }
         }, 60L, 60L);
+    }
+
+    public boolean isNight(World world){
+        long time= world.getTime();
+        return time >= 13000 && time < 18000;
     }
 
     public Player getRandomPlayer(List<Player> players) {

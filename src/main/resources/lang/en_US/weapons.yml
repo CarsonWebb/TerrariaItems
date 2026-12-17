@@ -532,3 +532,13 @@ sunfury:
   lore:
     - "&7Throw the sun"
     - "&710 Melee Damage"
+flaming_mace:
+  name: "Flaming Mace"
+  lore:
+    - "&7May the fire light your way"
+    - "&74 Melee Damage"
+mace:
+  name: "Mace"
+  lore:
+    - "&7Can be upgraded with torches"
+    - "&74 Melee Damage"
