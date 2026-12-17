@@ -43,7 +43,7 @@ public class DatapackLootHandler implements Listener {
     private final ArrayList<ItemStack> netherPotions=new ArrayList<>();
     private final ArrayList<ItemStack> shadowPrimary=new ArrayList<>();
     private final ArrayList<ItemStack> surfacePrimary=new ArrayList<>();
-    private final ArrayList<ItemStack> shadowSecondary=new ArrayList<>();
+    private final ArrayList<ItemStack> pyramidPrimary=new ArrayList<>();
 
     public DatapackLootHandler(Plugin plugin){
         this.plugin=plugin;
@@ -71,6 +71,7 @@ public class DatapackLootHandler implements Listener {
         netherPotions.addAll(Set.of(TitanPotion.getItem(plugin), MagicPowerPotion.getItem(plugin),fireRes,featherFall,invis));
         shadowPrimary.addAll(Set.of(Flamelash.getItem(plugin), HellwingBow.getItem(plugin), FlowerOfFire.getItem(plugin), Sunfury.getItem(plugin)));
         surfacePrimary.addAll(Set.of(Aglet.getItem(plugin), Blowpipe.getItem(plugin), WandOfSparking.getItem(plugin)));
+        pyramidPrimary.addAll(Set.of(SandstormInABottle.getItem(plugin)));
 
         Bukkit.getPluginManager().registerEvents(this, plugin);
     }
@@ -111,6 +112,11 @@ public class DatapackLootHandler implements Listener {
             }
             case "minecraft:chests/abandoned_camp_common_chest","minecraft:chests/pillager_outpost","minecraft:chests/ruined_portal" -> {
                 addLoot(event.getLoot(),surfacePrimary);
+            }
+            case "minecraft:chests/desert_pyramid" -> {
+                if(Math.random()<0.25){
+                    addLoot(event.getLoot(),pyramidPrimary);
+                }
             }
             case "minecraft:chests/village/village_armorer","minecraft:chests/village/village_butcher","minecraft:chests/village/village_cartographer","minecraft:chests/village/village_desert_house","minecraft:chests/village/village_fisher","minecraft:chests/village/village_fletcher","minecraft:chests/village/village_mason","minecraft:chests/village/village_plains_house","minecraft:chests/village/village_savanna_house","minecraft:chests/village/village_shepherd","minecraft:chests/village/village_snowy_house","minecraft:chests/village/village_taiga_house","minecraft:chests/village/village_tannery","minecraft:chests/village/village_temple","minecraft:chests/village/village_toolsmith","minecraft:chests/village/village_weaponsmith" -> {
                 if(Math.random()<0.75){
