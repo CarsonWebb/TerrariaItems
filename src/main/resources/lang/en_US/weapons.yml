@@ -42,7 +42,7 @@ handgun:
   name: "Handgun"
   lore:
     - "&7Shoots Bullets"
-    - "&74 Ranged Damage"
+    - "&75 Ranged Damage"
 megashark:
   name: "Megashark"
   lore:
@@ -185,7 +185,7 @@ caustic_edge:
   lore:
     - "&7Fires a bouncing caustic beam"
     - "&7Inflicts acid venom and slows down on enemy hits"
-    - "&718 Melee Damage"
+    - "&716 Melee Damage"
 christmas_tree_sword:
   name: "Christmas Tree Sword"
   lore:
@@ -235,7 +235,7 @@ tainted_blade:
   name: "Tainted Blade"
   lore:
     - "&7Inflicts poison on enemy hits"
-    - "&712 Melee Damage"
+    - "&710 Melee Damage"
 terra_blade:
   name: "Terra Blade"
   lore:

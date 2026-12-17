@@ -24,14 +24,14 @@ public class CausticEdge extends Sword {
     private final HashMap<UUID, Long> lastClickTime = new HashMap<>();
 
     public CausticEdge(Plugin plugin) {
-        super(plugin,"caustic_edge.name","#FF9696", Material.NETHERITE_SWORD,"caustic_edge","CausticEdge",0,0.75f,13.5f,0,50, "caustic_edge.lore");
+        super(plugin,"caustic_edge.name","#FF9696", Material.NETHERITE_SWORD,"caustic_edge","CausticEdge",0,0.75f,12f,0,50, "caustic_edge.lore");
     }
 
     public static ItemStack getItem(Plugin plugin) {
         ItemStack item=new CausticEdge(plugin).createItem();
         ItemMeta meta= item.getItemMeta();
-        meta.addAttributeModifier(Attribute.ATTACK_SPEED,new AttributeModifier(new NamespacedKey(plugin,"speed"),-2.0, AttributeModifier.Operation.ADD_NUMBER, EquipmentSlotGroup.MAINHAND));
-        meta.addAttributeModifier(Attribute.ATTACK_DAMAGE,new AttributeModifier(new NamespacedKey(plugin,"attack"),17, AttributeModifier.Operation.ADD_NUMBER, EquipmentSlotGroup.MAINHAND));
+        meta.addAttributeModifier(Attribute.ATTACK_SPEED,new AttributeModifier(new NamespacedKey(plugin,"speed"),-3.0, AttributeModifier.Operation.ADD_NUMBER, EquipmentSlotGroup.MAINHAND));
+        meta.addAttributeModifier(Attribute.ATTACK_DAMAGE,new AttributeModifier(new NamespacedKey(plugin,"attack"),15, AttributeModifier.Operation.ADD_NUMBER, EquipmentSlotGroup.MAINHAND));
         item.setItemMeta(meta);
         return item;
     }

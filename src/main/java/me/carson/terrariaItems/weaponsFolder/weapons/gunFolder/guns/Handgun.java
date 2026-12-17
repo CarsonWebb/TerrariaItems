@@ -22,7 +22,7 @@ public class Handgun extends Gun {
     NamespacedKey key = new NamespacedKey(plugin, "custom_item_id");
 
     public Handgun(Plugin plugin) {
-        super(plugin,"handgun.name","#96FF96",Material.WHITE_DYE,"handgun","Handgun",10,3,4,0,100,"handgun.lore");
+        super(plugin,"handgun.name","#96FF96",Material.WHITE_DYE,"handgun","Handgun",10,3,5,0,100,"handgun.lore");
     }
 
     @Override
