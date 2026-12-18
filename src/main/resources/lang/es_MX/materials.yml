@@ -93,3 +93,7 @@ mollusk_husk:
   name: "Cascarón de Molusco"
   lore:
     - "&7Los restos de un molusco"
+shadow_key:
+  name: "Llave de las Sombras"
+  lore:
+    - "&7Abre todos los Cofres de las Sombras"

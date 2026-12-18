@@ -42,7 +42,7 @@ handgun:
   name: "Pistola"
   lore:
     - "&7Dispara balas"
-    - "&74 de Daño"
+    - "&75 de Daño"
 megashark:
   name: "Megatibur"
   lore:
@@ -185,7 +185,7 @@ caustic_edge:
   lore:
     - "&7Dispara un rayo cáustico que rebota"
     - "&7Inflige veneno ácido y ralentiza al golpear enemigos"
-    - "&718 de Daño"
+    - "&716 de Daño"
 christmas_tree_sword:
   name: "Espada Árbol de Navidad"
   lore:
@@ -235,7 +235,7 @@ tainted_blade:
   name: "Hoja Corrompida"
   lore:
     - "&7Envenena a los enemigos al golpear"
-    - "&712 de Daño"
+    - "&710 de Daño"
 terra_blade:
   name: "Hoja Terra"
   lore:
@@ -250,7 +250,7 @@ volcano:
   name: "Volcán"
   lore:
     - "&7¡Está hecho de fuego!"
-    - "&715 de Daño"
+    - "&712 de Daño"
 blood_rain_bow:
   name: "Arco de Lluvia de Sangre"
   lore:
@@ -478,3 +478,67 @@ beam_sword:
   lore:
     - "&7Dispara un rayo de luz"
     - "&710 de Daño Cuerpo a Cuerpo"
+muramasa:
+  name: "Muramasa"
+  lore:
+    - "&77 de Daño Cuerpo a Cuerpo"
+magic_missile:
+  name: "Misil Mágico"
+  lore:
+    - "&7Lanza un misil controlable"
+    - "&78 de Daño Mágico"
+    - "&714 de Maná"
+aqua_scepter:
+  name: "Cetro Acuático"
+  lore:
+    - "&7Rocía una lluvia de agua"
+    - "&74 de Daño Mágico"
+    - "&77 de Maná"
+blue_moon:
+  name: "Luna Azul"
+  lore:
+    - "&7Lanza un mangual azul"
+    - "&77 de Daño Cuerpo a Cuerpo"
+flamelash:
+  name: "Látigo de Llamas"
+  lore:
+    - "&7Invoca una bola de fuego controlable"
+    - "&710 de Daño Mágico"
+    - "&721 de Maná"
+hellwing_bow:
+  name: "Arco Alainfernal"
+  lore:
+    - "&7Las flechas de madera se convierten en"
+    - "&7murciélagos en llamas"
+    - "&78 de Daño a Distancia"
+nights_edge:
+  name: "Filo de la Noche"
+  lore:
+    - "&712 de Daño Cuerpo a Cuerpo"
+rainbow_rod:
+  name: "Vara Arcoíris"
+  lore:
+    - "&7Lanza un arcoíris controlable"
+    - "&715 de Daño"
+    - "&721 de Maná"
+flower_of_fire:
+  name: "Flor de Fuego"
+  lore:
+    - "&7Lanza bolas de fuego"
+    - "&77 de Daño Mágico"
+    - "&79 de Maná"
+sunfury:
+  name: "Furia Solar"
+  lore:
+    - "&7Lanza el sol"
+    - "&710 de Daño Cuerpo a Cuerpo"
+flaming_mace:
+  name: "Maza Flamígera"
+  lore:
+    - "&7Que el fuego ilumine tu camino"
+    - "&74 de Daño Cuerpo a Cuerpo"
+mace:
+  name: "Maza"
+  lore:
+    - "&7Se puede mejorar con antorchas"
+    - "&74 de Daño Cuerpo a Cuerpo"

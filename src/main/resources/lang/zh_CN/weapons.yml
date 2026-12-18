@@ -42,7 +42,7 @@ handgun:
   name: "手枪"
   lore:
     - "&7发射子弹"
-    - "&74点伤害"
+    - "&75点伤害"
 megashark:
   name: "巨鲨枪"
   lore:
@@ -185,7 +185,7 @@ caustic_edge:
   lore:
     - "&7发射弹跳的腐蚀光束"
     - "&7命中敌人时施加酸性毒液并减速"
-    - "&718点伤害"
+    - "&716点伤害"
 christmas_tree_sword:
   name: "圣诞树剑"
   lore:
@@ -235,7 +235,7 @@ tainted_blade:
   name: "污染之刃"
   lore:
     - "&7命中敌人时施加中毒"
-    - "&712点伤害"
+    - "&710点伤害"
 terra_blade:
   name: "泰拉之刃"
   lore:
@@ -250,7 +250,7 @@ volcano:
   name: "火山"
   lore:
     - "&7它是由火焰构成的！"
-    - "&715点伤害"
+    - "&712点伤害"
 blood_rain_bow:
   name: "血雨之弓"
   lore:
@@ -478,3 +478,67 @@ beam_sword:
   lore:
     - "&7发射一道光束"
     - "&710 点近战伤害"
+muramasa:
+  name: "村正"
+  lore:
+    - "&77 点近战伤害"
+magic_missile:
+  name: "魔法飞弹"
+  lore:
+    - "&7施放可控制的飞弹"
+    - "&78 点魔法伤害"
+    - "&714 点法力"
+aqua_scepter:
+  name: "水之权杖"
+  lore:
+    - "&7喷射出一阵水流"
+    - "&74 点魔法伤害"
+    - "&77 点法力"
+blue_moon:
+  name: "蓝月"
+  lore:
+    - "&7投掷一把蓝色链枷"
+    - "&77 点近战伤害"
+flamelash:
+  name: "烈焰之鞭"
+  lore:
+    - "&7召唤一个可控制的火球"
+    - "&710 点魔法伤害"
+    - "&721 点法力"
+hellwing_bow:
+  name: "地狱之翼弓"
+  lore:
+    - "&7木箭会变成"
+    - "&7燃烧的蝙蝠"
+    - "&78 点远程伤害"
+nights_edge:
+  name: "永夜刃"
+  lore:
+    - "&712 点近战伤害"
+rainbow_rod:
+  name: "彩虹魔杖"
+  lore:
+    - "&7施放可控制的彩虹"
+    - "&715 点伤害"
+    - "&721 点法力"
+flower_of_fire:
+  name: "火之花"
+  lore:
+    - "&7投掷火球"
+    - "&77 点魔法伤害"
+    - "&79 点法力"
+sunfury:
+  name: "太阳之怒"
+  lore:
+    - "&7投掷太阳"
+    - "&710 点近战伤害"
+flaming_mace:
+  name: "烈焰重锤"
+  lore:
+    - "&7愿火焰照亮你的道路"
+    - "&74 点近战伤害"
+mace:
+  name: "重锤"
+  lore:
+    - "&7可用火把升级"
+    - "&74 点近战伤害"
