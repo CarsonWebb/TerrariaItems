@@ -15,7 +15,7 @@ public class HellwingBow extends Bow implements Listener {
     private final HellwingBat hellwingBat = new HellwingBat(plugin);
 
     public HellwingBow(Plugin plugin) {
-        super(plugin,"hellwing_bow.name","#FFC896", Material.MAGMA_CREAM,"hellwing_bow","HellwingBow",0,2f,6,0.25f, "hellwing_bow.lore");
+        super(plugin,"hellwing_bow.name","#FFC896", Material.MAGMA_CREAM,"hellwing_bow","HellwingBow",0,2f,8,0.25f, "hellwing_bow.lore");
     }
 
     public static ItemStack getItem(Plugin plugin) {

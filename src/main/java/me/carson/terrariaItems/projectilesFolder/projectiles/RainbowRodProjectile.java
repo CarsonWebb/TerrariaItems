@@ -109,7 +109,7 @@ public class RainbowRodProjectile extends Projectile {
             if(result!=null){
                 if(result.getHitBlock()!=null){
                     if(!result.getHitBlock().isPassable() && result.getHitBlockFace()!=null){
-                        result.getHitBlock().getWorld().createExplosion(proj.getLocation(), 4.0F, false, false);
+                        result.getHitBlock().getWorld().createExplosion(proj.getLocation(), 3F, false, false);
                         proj.remove();
                         rainbowhMap.remove(player.getUniqueId());
                         task.cancel();

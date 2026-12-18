@@ -510,7 +510,7 @@ hellwing_bow:
   lore:
     - "&7Wooden arrows turn into"
     - "&7flaming bats"
-    - "&76 Ranged Damage"
+    - "&78 Ranged Damage"
 nights_edge:
   name: "Night's Edge"
   lore:

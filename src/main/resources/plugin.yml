@@ -1,5 +1,5 @@
 name: TerrariaItems
-version: '5.0'
+version: '5.1'
 main: me.carson.terrariaItems.TerrariaItems
 api-version: '1.21'
 commands:
