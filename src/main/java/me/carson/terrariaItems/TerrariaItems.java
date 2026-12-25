@@ -17,6 +17,7 @@ import me.carson.terrariaItems.armorFolder.ArmorManager;
 import me.carson.terrariaItems.materialsFolder.MaterialManager;
 import me.carson.terrariaItems.projectilesFolder.ProjectileManager;
 import me.carson.terrariaItems.toolFolder.ToolManager;
+import me.carson.terrariaItems.toolFolder.tools.LivingWoodWand;
 import me.carson.terrariaItems.weaponsFolder.WeaponListeners;
 import me.carson.terrariaItems.weaponsFolder.WeaponManager;
 import org.bukkit.Bukkit;
@@ -70,6 +71,7 @@ public final class TerrariaItems extends JavaPlugin{
         CustomRecipeManager customRecipeManager = new CustomRecipeManager(this);
         customRecipeManager.registerAll();
         Bukkit.getPluginManager().registerEvents(new RecipeValidationListener(customRecipeManager), this);
+        Bukkit.getPluginManager().registerEvents(new LivingWoodWand(this), this);
 
         CustomRecipeDiscoverManager.getInstance().freeze();
 

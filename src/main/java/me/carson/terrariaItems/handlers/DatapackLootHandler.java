@@ -3,6 +3,7 @@ package me.carson.terrariaItems.handlers;
 import me.carson.terrariaItems.accesoryFolder.accessories.*;
 import me.carson.terrariaItems.materialsFolder.materials.ShadowKey;
 import me.carson.terrariaItems.miscFolder.fishingRods.FiberglassFishingPole;
+import me.carson.terrariaItems.toolFolder.tools.LivingWoodWand;
 import me.carson.terrariaItems.toolFolder.tools.MagicMirror;
 import me.carson.terrariaItems.toolFolder.tools.potions.MagicPowerPotion;
 import me.carson.terrariaItems.toolFolder.tools.potions.TitanPotion;
@@ -103,6 +104,9 @@ public class DatapackLootHandler implements Listener {
                     addLoot(event.getLoot(),netherPotions);
                     addLoot(event.getLoot(),netherPotions);
                 }
+            }
+            case "ti_pack:chests/living_tree" -> {
+                event.getLoot().add(LivingWoodWand.getItem(plugin));
             }
             case "minecraft:chests/simple_dungeon"->{
                 addLoot(event.getLoot(),dungeonPrimary);

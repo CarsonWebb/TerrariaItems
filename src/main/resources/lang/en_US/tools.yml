@@ -186,3 +186,7 @@ monster_lasagna:
   lore:
     - "&7Tastes like hairs and meats with noodle"
     - "&9Medium improvements to all stats (8:00)"
+living_wood_wand:
+  name: "Living Wood Wand"
+  lore:
+    - "&7Can strip and unstrip logs"

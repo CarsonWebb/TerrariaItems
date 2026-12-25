@@ -32,6 +32,7 @@ public class ToolManager implements Listener {
         toolKey = new NamespacedKey(plugin, "custom_item_id");
         Bukkit.getPluginManager().registerEvents(this, plugin);
 
+
         toolList.put("Cosmolight",new Cosmolight(plugin));
         toolList.put("MomentumCapacitor",new MomentumCapacitor(plugin));
         toolList.put("RodOfDiscord",new RodOfDiscord(plugin));
@@ -74,6 +75,7 @@ public class ToolManager implements Listener {
         toolList.put("AppleJuice",new AppleJuice(plugin));
         toolList.put("FruitSalad",new FruitSalad(plugin));
         toolList.put("MonsterLasagna",new MonsterLasagna(plugin));
+        toolList.put("LivingWoodWand",new LivingWoodWand(plugin));
 
         itemRegistry.addFromTool(toolList);
     }
