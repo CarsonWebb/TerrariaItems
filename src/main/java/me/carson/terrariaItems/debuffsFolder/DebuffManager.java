@@ -22,6 +22,7 @@ public class DebuffManager {
         debuffMap.put("Eutrophication",new Eutrophication(plugin));
         debuffMap.put("BrokenArmor",new BrokenArmor(plugin));
         debuffMap.put("Bleed",new Bleed(plugin));
+        debuffMap.put("Frostbite",new Frostbite(plugin));
     }
 
     public Debuff getDebuff(String debuffID){

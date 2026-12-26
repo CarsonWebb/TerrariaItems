@@ -54,31 +54,41 @@ forbidden_treads:
     - "&710% de aumento de daño mágico"
     - "&7+3 Armadura"
 frost_boots:
-  name: "Botas de Escarcha"
+  name: "Botas de escarcha"
   lore:
-    - "&710% de aumento de velocidad de movimiento"
-    - "&7+0.2 de aumento de velocidad de ataque"
-    - "&7+5 Armadura"
+    - "&710% de velocidad de movimiento aumentada"
+    - "&7+0.2 de velocidad de ataque aumentada"
+    - "&7Bonificación de Conjunto: Los ataques cuerpo a "
+    - "&7cuerpo y a distancia infligen Congelación"
+    - "&7+5 de Armadura"
 frost_breastplate:
-  name: "Pechera de Escarcha"
+  name: "Peto de Escarcha"
   lore:
-    - "&711% de aumento de probabilidad de golpe crítico"
-    - "&7+10 Armadura"
+    - "&711% de probabilidad de golpe crítico aumentada"
+    - "&7Bonificación de Conjunto: Los ataques cuerpo a "
+    - "&7cuerpo y a distancia infligen Congelación"
+    - "&7+10 de Armadura"
 frost_elytra:
-  name: "Elitros de Escarcha"
+  name: "Élitros de Escarcha"
   lore:
-    - "&75% de aumento de probabilidad de golpe crítico"
-    - "&7+5 Armadura"
+    - "&75% de probabilidad de golpe crítico aumentada"
+    - "&7Bonificación de Conjunto: Los ataques cuerpo a "
+    - "&7cuerpo y a distancia infligen Congelación"
+    - "&7+5 de Armadura"
 frost_helmet:
   name: "Casco de Escarcha"
   lore:
-    - "&716% de aumento de daño cuerpo a cuerpo y a distancia"
-    - "&7+5 Armadura"
+    - "&716% de daño cuerpo a cuerpo y a distancia aumentado"
+    - "&7Bonificación de Conjunto: Los ataques cuerpo a "
+    - "&7cuerpo y a distancia infligen Congelación"
+    - "&7+5 de Armadura"
 frost_leggings:
   name: "Grebas de Escarcha"
   lore:
-    - "&7Aumenta el daño cuerpo a cuerpo y a distancia en un 10%"
-    - "&7+8 Armadura"
+    - "&7Aumenta el daño cuerpo a cuerpo y a distancia un 10%"
+    - "&7Bonificación de Conjunto: Los ataques cuerpo a "
+    - "&7cuerpo y a distancia infligen Congelación"
+    - "&7+8 de Armadura"
 hallowed_boots:
   name: "Botas Sagradas"
   lore:

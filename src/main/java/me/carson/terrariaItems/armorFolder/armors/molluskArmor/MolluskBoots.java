@@ -16,7 +16,7 @@ import org.bukkit.plugin.Plugin;
 public class MolluskBoots extends Armor {
 
     public MolluskBoots(Plugin plugin){
-        super(plugin,"mollusk_boots.name","#FF96FF", Material.NETHERITE_BOOTS,"mollusk_boots","mollusk_armor",EquipmentSlot.FEET,"MolluskBoots","mollusk_boots.lore");
+        super(plugin,"mollusk_boots.name","#FF96FF", Material.NETHERITE_BOOTS,"mollusk_boots","mollusk_armor",EquipmentSlot.FEET,"MolluskBoots","mollusk_boots.lore","mollusk_armor");
     }
 
     public static ItemStack getItem(Plugin plugin) {

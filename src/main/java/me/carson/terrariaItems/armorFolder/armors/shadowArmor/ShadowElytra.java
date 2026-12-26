@@ -14,7 +14,7 @@ import java.util.List;
 public class ShadowElytra extends Armor {
 
     public ShadowElytra(Plugin plugin){
-        super(plugin,"unobtainable.name","#9696FF", Material.ELYTRA,"shadow_elytra","shadow_armor", EquipmentSlot.CHEST,"ShadowElytra","unobtainable.lore");
+        super(plugin,"unobtainable.name","#9696FF", Material.ELYTRA,"shadow_elytra","shadow_armor", EquipmentSlot.CHEST,"ShadowElytra","unobtainable.lore","shadow_armor");
     }
 
     public static ItemStack getItem(Plugin plugin) {

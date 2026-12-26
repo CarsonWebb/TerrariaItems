@@ -14,7 +14,7 @@ import java.util.List;
 public class ShadowScalemail extends Armor {
 
     public ShadowScalemail(Plugin plugin){
-        super(plugin,"shadow_scalemail.name","#9696FF", Material.DIAMOND_CHESTPLATE,"shadow_scalemail","shadow_armor", EquipmentSlot.CHEST,"ShadowScalemail","shadow_scalemail.lore");
+        super(plugin,"shadow_scalemail.name","#9696FF", Material.DIAMOND_CHESTPLATE,"shadow_scalemail","shadow_armor", EquipmentSlot.CHEST,"ShadowScalemail","shadow_scalemail.lore","shadow_armor");
     }
 
     public static ItemStack getItem(Plugin plugin) {

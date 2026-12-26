@@ -21,7 +21,7 @@ import java.util.List;
 public class HallowedMask extends Armor{
 
     public HallowedMask(Plugin plugin){
-        super(plugin,"hallowed_mask.name","#FF96FF", Material.NETHERITE_HELMET,"hallowed_mask","hallowed_armor", EquipmentSlot.HEAD,"HallowedMask","hallowed_mask.lore");
+        super(plugin,"hallowed_mask.name","#FF96FF", Material.NETHERITE_HELMET,"hallowed_mask","hallowed_armor", EquipmentSlot.HEAD,"HallowedMask","hallowed_mask.lore","hallowed_armor");
     }
 
     @Override

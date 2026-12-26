@@ -14,7 +14,7 @@ import java.util.List;
 public class NecroBreastplate extends Armor {
 
     public NecroBreastplate(Plugin plugin){
-        super(plugin,"necro_breastplate.name","#96FF96", Material.DIAMOND_CHESTPLATE,"necro_breastplate","necro_armor",EquipmentSlot.CHEST,"NecroBreastplate","necro_breastplate.lore");
+        super(plugin,"necro_breastplate.name","#96FF96", Material.DIAMOND_CHESTPLATE,"necro_breastplate","necro_armor",EquipmentSlot.CHEST,"NecroBreastplate","necro_breastplate.lore","necro_armor");
     }
 
     public static ItemStack getItem(Plugin plugin) {

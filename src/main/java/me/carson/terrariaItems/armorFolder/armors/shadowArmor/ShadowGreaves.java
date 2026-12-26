@@ -14,7 +14,7 @@ import java.util.List;
 public class ShadowGreaves extends Armor {
 
     public ShadowGreaves(Plugin plugin){
-        super(plugin,"shadow_greaves.name","#9696FF", Material.DIAMOND_BOOTS,"shadow_greaves","shadow_armor", EquipmentSlot.FEET,"ShadowGreaves","shadow_greaves.lore");
+        super(plugin,"shadow_greaves.name","#9696FF", Material.DIAMOND_BOOTS,"shadow_greaves","shadow_armor", EquipmentSlot.FEET,"ShadowGreaves","shadow_greaves.lore","shadow_armor");
     }
 
     public static ItemStack getItem(Plugin plugin) {

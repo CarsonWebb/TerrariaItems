@@ -16,7 +16,7 @@ import java.util.List;
 public class MoltenChestplate extends Armor {
 
     public MoltenChestplate(Plugin plugin){
-        super(plugin,"molten_chestplate.name","#FFC896", Material.NETHERITE_CHESTPLATE,"molten_chestplate","molten_armor", EquipmentSlot.CHEST,"MoltenChestplate","molten_chestplate.lore");
+        super(plugin,"molten_chestplate.name","#FFC896", Material.NETHERITE_CHESTPLATE,"molten_chestplate","molten_armor", EquipmentSlot.CHEST,"MoltenChestplate","molten_chestplate.lore","molten_armor");
     }
 
     public static ItemStack getItem(Plugin plugin) {

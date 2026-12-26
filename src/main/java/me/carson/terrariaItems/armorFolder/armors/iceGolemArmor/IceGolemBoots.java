@@ -19,7 +19,7 @@ import java.util.List;
 public class IceGolemBoots extends Armor {
 
     public IceGolemBoots(Plugin plugin){
-        super(plugin,"unobtainable.name","#FFFFFF", Material.LEATHER_BOOTS,"cactus_chestplate","ice_golem_armor", EquipmentSlot.FEET,"IceGolemBoots","unobtainable.lore");
+        super(plugin,"unobtainable.name","#FFFFFF", Material.LEATHER_BOOTS,"cactus_chestplate","ice_golem_armor", EquipmentSlot.FEET,"IceGolemBoots","unobtainable.lore","unobtainable");
     }
 
     @Override

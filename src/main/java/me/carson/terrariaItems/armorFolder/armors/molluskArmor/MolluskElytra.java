@@ -15,7 +15,7 @@ import org.bukkit.plugin.Plugin;
 public class MolluskElytra extends Armor {
 
     public MolluskElytra(Plugin plugin){
-        super(plugin,"mollusk_elytra.name","#FF96FF", Material.ELYTRA,"mollusk_elytra_sprite","mollusk_elytra_armor", EquipmentSlot.CHEST,"MolluskElytra","mollusk_elytra.lore");
+        super(plugin,"mollusk_elytra.name","#FF96FF", Material.ELYTRA,"mollusk_elytra_sprite","mollusk_elytra_armor", EquipmentSlot.CHEST,"MolluskElytra","mollusk_elytra.lore","mollusk_armor");
     }
 
     public static ItemStack getItem(Plugin plugin) {

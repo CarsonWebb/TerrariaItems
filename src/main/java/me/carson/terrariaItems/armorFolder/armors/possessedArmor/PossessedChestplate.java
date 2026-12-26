@@ -14,7 +14,7 @@ import java.util.List;
 public class PossessedChestplate extends Armor {
 
     public PossessedChestplate(Plugin plugin){
-        super(plugin,"unobtainable.name","#FFFFFF", Material.DIAMOND_CHESTPLATE,"shadow_scalemail","possessed_armor", EquipmentSlot.CHEST,"PossessedChestplate","unobtainable.lore");
+        super(plugin,"unobtainable.name","#FFFFFF", Material.DIAMOND_CHESTPLATE,"shadow_scalemail","possessed_armor", EquipmentSlot.CHEST,"PossessedChestplate","unobtainable.lore","unobtainable");
     }
 
     @Override

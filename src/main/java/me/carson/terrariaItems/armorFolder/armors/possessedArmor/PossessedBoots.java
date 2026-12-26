@@ -14,7 +14,7 @@ import java.util.List;
 public class PossessedBoots extends Armor {
 
     public PossessedBoots(Plugin plugin){
-        super(plugin,"unobtainable.name","#FFFFFF", Material.IRON_BOOTS,"shadow_greaves","possessed_armor", EquipmentSlot.FEET,"PossessedBoots","unobtainable.lore");
+        super(plugin,"unobtainable.name","#FFFFFF", Material.IRON_BOOTS,"shadow_greaves","possessed_armor", EquipmentSlot.FEET,"PossessedBoots","unobtainable.lore","unobtainable");
     }
 
     @Override

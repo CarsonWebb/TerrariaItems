@@ -16,7 +16,7 @@ import java.util.List;
 public class WizardHat extends Armor {
 
     public WizardHat(Plugin plugin){
-        super(plugin,"wizard_hat.name","#96FF96", Material.LEATHER_HELMET,"wizard_hat","tim_armor",EquipmentSlot.HEAD,"WizardHat","wizard_hat.lore");
+        super(plugin,"wizard_hat.name","#96FF96", Material.LEATHER_HELMET,"wizard_hat","tim_armor",EquipmentSlot.HEAD,"WizardHat","wizard_hat.lore","unobtainable");
     }
 
     public static ItemStack getItem(Plugin plugin) {

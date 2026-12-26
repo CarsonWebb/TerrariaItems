@@ -6,6 +6,7 @@ import org.bukkit.Location;
 import org.bukkit.NamespacedKey;
 import org.bukkit.Particle;
 import org.bukkit.damage.DamageType;
+import org.bukkit.entity.AbstractArrow;
 import org.bukkit.entity.LivingEntity;
 import org.bukkit.entity.Player;
 import org.bukkit.entity.Projectile;
@@ -34,40 +35,60 @@ public class PlayerDamageHandler implements Listener {
 
     @EventHandler
     public void onPlayerAttack(EntityDamageByEntityEvent event) {
-        if (!(event.getDamager() instanceof Player player)) return;
-        double extraDamage=0;
-        double originalDamage=event.getDamage();
-        UUID id=player.getUniqueId();
         DamageType type=event.getDamageSource().getDamageType();
-        extraDamage+=originalDamage *playerInstance.getBonusDamage(id);
+        if ((event.getDamager() instanceof Player player)){
+            double extraDamage=0;
+            double originalDamage=event.getDamage();
+            UUID id=player.getUniqueId();
+            extraDamage+=originalDamage *playerInstance.getBonusDamage(id);
 
-        if(type==DamageType.PLAYER_ATTACK) {
-            extraDamage+=originalDamage *playerInstance.getBonusMelee(id);
-        }
-        if(type==DamageType.LIGHTNING_BOLT){
-            extraDamage+=originalDamage *playerInstance.getBonusMagic(id);
-        }
-        if(type==DamageType.TRIDENT){
-            extraDamage+=originalDamage *playerInstance.getBonusRogue(id);
-        }
-        if(event.getDamager() instanceof Projectile projectile) {
-            ProjectileSource source = projectile.getShooter();
-            if (!(source ==player)) {return;}
-            extraDamage+=originalDamage *playerInstance.getBonusRanged(id);
-        }
-        if(type==DamageType.ARROW){
-            extraDamage+=originalDamage *playerInstance.getBonusRanged(id);
-        }
-        if(Math.random()<playerInstance.getCritChance(id)){
-            event.setDamage((originalDamage+extraDamage)*1.5);
-            if(event.getEntity() instanceof LivingEntity entity){
-                spawnCritEffect(entity.getEyeLocation());
+            if(type==DamageType.PLAYER_ATTACK) {
+                extraDamage+=originalDamage *playerInstance.getBonusMelee(id);
             }
-            //player.sendMessage("Damage: "+((originalDamage+extraDamage)*2));
-        }else{
-            event.setDamage(originalDamage+extraDamage);
-            //player.sendMessage("Damage: "+(originalDamage+extraDamage));
+            if(type==DamageType.LIGHTNING_BOLT){
+                extraDamage+=originalDamage *playerInstance.getBonusMagic(id);
+            }
+            if(type==DamageType.TRIDENT){
+                extraDamage+=originalDamage *playerInstance.getBonusRogue(id);
+            }
+            if(event.getDamager() instanceof Projectile projectile) {
+                ProjectileSource source = projectile.getShooter();
+                if (!(source ==player)) {return;}
+                extraDamage+=originalDamage *playerInstance.getBonusRanged(id);
+            }
+            if(type==DamageType.ARROW){
+                extraDamage+=originalDamage *playerInstance.getBonusRanged(id);
+            }
+            if(Math.random()<playerInstance.getCritChance(id)){
+                event.setDamage((originalDamage+extraDamage)*1.5);
+                if(event.getEntity() instanceof LivingEntity entity){
+                    spawnCritEffect(entity.getEyeLocation());
+                }
+                //player.sendMessage("Damage: "+((originalDamage+extraDamage)*2));
+            }else{
+                event.setDamage(originalDamage+extraDamage);
+                //player.sendMessage("Damage: "+(originalDamage+extraDamage));
+            }
+        }else if((event.getDamager() instanceof AbstractArrow arrow)){
+            if (!(arrow.getShooter() instanceof Player player)) return;
+            if(type==DamageType.TRIDENT){return;}
+            double extraDamage=0;
+            double originalDamage=event.getDamage();
+            UUID id=player.getUniqueId();
+            extraDamage+=originalDamage *playerInstance.getBonusDamage(id);
+            extraDamage+=originalDamage *playerInstance.getBonusRanged(id);
+            if(Math.random()<playerInstance.getCritChance(id)){
+                event.setDamage((originalDamage+(extraDamage*0.5))*1.5);
+                if(event.getEntity() instanceof LivingEntity entity){
+                    spawnCritEffect(entity.getEyeLocation());
+                }
+                //player.sendMessage("Damage: "+((originalDamage+extraDamage)*1.5));
+            }else{
+                event.setDamage(originalDamage+(extraDamage*0.5));
+                //player.sendMessage("Damage: "+(originalDamage+extraDamage));
+            }
         }
+
     }
 
     public void spawnCritEffect(Location location){

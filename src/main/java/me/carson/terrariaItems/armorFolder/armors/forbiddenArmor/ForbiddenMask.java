@@ -17,7 +17,7 @@ import java.util.List;
 public class ForbiddenMask extends Armor {
 
     public ForbiddenMask(Plugin plugin){
-        super(plugin,"forbidden_mask.name","#FF96FF", Material.NETHERITE_HELMET,"forbidden_mask","forbidden_armor", EquipmentSlot.HEAD,"ForbiddenMask","forbidden_mask.lore");
+        super(plugin,"forbidden_mask.name","#FF96FF", Material.NETHERITE_HELMET,"forbidden_mask","forbidden_armor", EquipmentSlot.HEAD,"ForbiddenMask","forbidden_mask.lore","forbidden_armor");
     }
 
     public static ItemStack getItem(Plugin plugin) {

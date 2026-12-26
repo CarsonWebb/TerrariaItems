@@ -25,7 +25,7 @@ public class UmbraphileRegalia extends Armor implements Listener {
 
 
     public UmbraphileRegalia(Plugin plugin){
-        super(plugin,"umbraphile_regalia.name","#96FF0A", Material.NETHERITE_CHESTPLATE,"umbraphile_regalia","umbraphile_armor", EquipmentSlot.CHEST,"UmbraphileRegalia","umbraphile_regalia.lore");
+        super(plugin,"umbraphile_regalia.name","#96FF0A", Material.NETHERITE_CHESTPLATE,"umbraphile_regalia","umbraphile_armor", EquipmentSlot.CHEST,"UmbraphileRegalia","umbraphile_regalia.lore","umbraphile_armor");
     }
 
     @Override

@@ -16,7 +16,7 @@ import java.util.List;
 public class MoltenElytra extends Armor {
 
     public MoltenElytra(Plugin plugin){
-        super(plugin,"unobtainable.name","#FFC896", Material.ELYTRA,"molten_elytra","molten_armor", EquipmentSlot.CHEST,"MoltenElytra","unobtainable.lore");
+        super(plugin,"unobtainable.name","#FFC896", Material.ELYTRA,"molten_elytra","molten_armor", EquipmentSlot.CHEST,"MoltenElytra","unobtainable.lore","molten_armor");
     }
 
     public static ItemStack getItem(Plugin plugin) {

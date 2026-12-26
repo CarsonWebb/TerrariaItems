@@ -21,7 +21,7 @@ import java.util.List;
 public class FrostHelmet extends Armor {
 
     public FrostHelmet(Plugin plugin){
-        super(plugin,"frost_helmet.name","#FF96FF", Material.NETHERITE_HELMET,"frost_helmet","frost_armor", EquipmentSlot.HEAD,"FrostHelmet","frost_helmet.lore");
+        super(plugin,"frost_helmet.name","#FF96FF", Material.NETHERITE_HELMET,"frost_helmet","frost_armor", EquipmentSlot.HEAD,"FrostHelmet","frost_helmet.lore","frost_armor");
     }
 
     public static ItemStack getItem(Plugin plugin) {

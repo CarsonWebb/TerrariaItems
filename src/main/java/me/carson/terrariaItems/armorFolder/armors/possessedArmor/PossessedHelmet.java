@@ -14,7 +14,7 @@ import java.util.List;
 public class PossessedHelmet extends Armor {
 
     public PossessedHelmet(Plugin plugin){
-        super(plugin,"unobtainable.name","#FFFFFF", Material.IRON_HELMET,"shadow_helmet","possessed_armor", EquipmentSlot.HEAD,"PossessedHelmet","unobtainable.lore");
+        super(plugin,"unobtainable.name","#FFFFFF", Material.IRON_HELMET,"shadow_helmet","possessed_armor", EquipmentSlot.HEAD,"PossessedHelmet","unobtainable.lore","unobtainable");
     }
 
     @Override

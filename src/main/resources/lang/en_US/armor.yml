@@ -58,30 +58,40 @@ forbidden_treads:
     - "&710% increased magic and rogue damage"
     - "&7+3 Armor"
 frost_boots:
-  name: "Frost_Boots"
+  name: "Frost Boots"
   lore:
     - "&710% increased movement speed"
     - "&7+0.2 increased attack speed"
+    - "&7Set Bonus: Melee and Ranged "
+    - "&7attacks inflict Frostbite"
     - "&7+5 Armor"
 frost_breastplate:
   name: "Frost Breastplate"
   lore:
     - "&711% increased critical strike chance"
+    - "&7Set Bonus: Melee and Ranged "
+    - "&7attacks inflict Frostbite"
     - "&7+10 Armor"
 frost_elytra:
   name: "Frost Elytra"
   lore:
     - "&75% increased critical strike chance"
+    - "&7Set Bonus: Melee and Ranged "
+    - "&7attacks inflict Frostbite"
     - "&7+5 Armor"
 frost_helmet:
   name: "Frost Helmet"
   lore:
     - "&716% increased melee and ranged damage"
+    - "&7Set Bonus: Melee and Ranged "
+    - "&7attacks inflict Frostbite"
     - "&7+5 Armor"
 frost_leggings:
   name: "Frost Leggings"
   lore:
     - "&7Increases melee and ranged damage by 10%"
+    - "&7Set Bonus: Melee and Ranged "
+    - "&7attacks inflict Frostbite"
     - "&7+8 Armor"
 hallowed_boots:
   name: "Hallowed Boots"

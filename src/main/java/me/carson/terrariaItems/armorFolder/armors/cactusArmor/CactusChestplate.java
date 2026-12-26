@@ -19,7 +19,7 @@ import java.util.List;
 public class CactusChestplate extends Armor {
 
     public CactusChestplate(Plugin plugin){
-        super(plugin,"cactus_chestplate.name","#FFFFFF", Material.LEATHER_CHESTPLATE,"cactus_chestplate","cactus_armor", EquipmentSlot.CHEST,"CactusChestplate","cactus_chestplate.lore");
+        super(plugin,"cactus_chestplate.name","#FFFFFF", Material.LEATHER_CHESTPLATE,"cactus_chestplate","cactus_armor", EquipmentSlot.CHEST,"CactusChestplate","cactus_chestplate.lore","cactus_armor");
     }
 
     @Override

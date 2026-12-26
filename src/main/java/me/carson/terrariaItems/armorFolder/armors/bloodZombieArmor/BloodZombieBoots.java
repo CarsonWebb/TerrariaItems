@@ -15,7 +15,7 @@ import org.bukkit.plugin.Plugin;
 public class BloodZombieBoots extends Armor {
 
     public BloodZombieBoots(Plugin plugin){
-        super(plugin,"unobtainable.name","#FFFFFF", Material.LEATHER_BOOTS,"cactus_chestplate","blood_zombie_armor", EquipmentSlot.FEET,"BloodZombieBoots","unobtainable.lore");
+        super(plugin,"unobtainable.name","#FFFFFF", Material.LEATHER_BOOTS,"cactus_chestplate","blood_zombie_armor", EquipmentSlot.FEET,"BloodZombieBoots","unobtainable.lore","unobtainable");
     }
 
     @Override

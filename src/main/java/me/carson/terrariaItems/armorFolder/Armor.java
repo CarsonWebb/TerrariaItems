@@ -5,6 +5,9 @@ import me.carson.terrariaItems.handlers.PlayerDataHandler;
 import org.bukkit.Material;
 import org.bukkit.NamespacedKey;
 import org.bukkit.entity.Player;
+import org.bukkit.event.EventHandler;
+import org.bukkit.event.Listener;
+import org.bukkit.event.entity.EntityDamageByEntityEvent;
 import org.bukkit.inventory.EquipmentSlot;
 import org.bukkit.inventory.ItemFlag;
 import org.bukkit.inventory.ItemStack;
@@ -17,7 +20,7 @@ import org.bukkit.plugin.Plugin;
 import java.util.ArrayList;
 
 
-public abstract class Armor {
+public abstract class Armor{
 
     protected final Plugin plugin;
     protected final String name;
@@ -28,12 +31,14 @@ public abstract class Armor {
     protected final EquipmentSlot slot;
     protected final String id;
     protected final String lore;
+    protected final String armorID;
     private final NamespacedKey customItemKey;
+    private final NamespacedKey armorIDKey;
     public final PlayerDataHandler playerInstance=PlayerDataHandler.getInstance();
     public final TILangManager lang =TILangManager.getInstance();
 
 
-    public Armor(Plugin plugin, String name, String rarity, Material baseMaterial, String texture, String model, EquipmentSlot slot, String id, String lore) {
+    public Armor(Plugin plugin, String name, String rarity, Material baseMaterial, String texture, String model, EquipmentSlot slot, String id, String lore,String armorID) {
         this.plugin = plugin;
         this.name = name;
         this.rarity = rarity;
@@ -44,6 +49,8 @@ public abstract class Armor {
         this.id = id;
         customItemKey=new NamespacedKey(plugin, "customItem");
         this.lore = lore;
+        armorIDKey=new NamespacedKey(plugin, "armor_id");
+        this.armorID=armorID;
     }
 
     public ItemStack createItem() {
@@ -57,6 +64,7 @@ public abstract class Armor {
         meta.getPersistentDataContainer().set(key, PersistentDataType.STRING, id);
         meta.setItemModel(new NamespacedKey("terraria", texture));
         meta.getPersistentDataContainer().set(customItemKey, PersistentDataType.BYTE, (byte) 1);
+        meta.getPersistentDataContainer().set(armorIDKey, PersistentDataType.STRING, armorID);
         meta.setMaxStackSize(Integer.valueOf(1));
         EquippableComponent equip= meta.getEquippable();
         equip.setSlot(slot);
@@ -65,6 +73,8 @@ public abstract class Armor {
         armor.setItemMeta(meta);
         return armor;
     }
+
+
 
     public boolean isThisItem(ItemStack item) {
         if (item == null || !item.hasItemMeta()) return false;

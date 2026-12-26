@@ -16,7 +16,7 @@ import java.util.List;
 public class NecroHelmet extends Armor {
 
     public NecroHelmet(Plugin plugin){
-        super(plugin,"necro_helmet.name","#96FF96", Material.DIAMOND_HELMET,"necro_helmet","necro_armor",EquipmentSlot.HEAD,"NecroHelmet","necro_helmet.lore");
+        super(plugin,"necro_helmet.name","#96FF96", Material.DIAMOND_HELMET,"necro_helmet","necro_armor",EquipmentSlot.HEAD,"NecroHelmet","necro_helmet.lore","necro_armor");
     }
 
     public static ItemStack getItem(Plugin plugin) {

@@ -13,7 +13,7 @@ import org.bukkit.plugin.Plugin;
 public class ForbiddenCirclet extends Armor {
 
     public ForbiddenCirclet(Plugin plugin){
-        super(plugin,"forbidden_circlet.name","#FF96FF", Material.NETHERITE_HELMET,"forbidden_circlet","forbidden_armor", EquipmentSlot.HEAD,"ForbiddenCirclet","forbidden_circlet.lore");
+        super(plugin,"forbidden_circlet.name","#FF96FF", Material.NETHERITE_HELMET,"forbidden_circlet","forbidden_armor", EquipmentSlot.HEAD,"ForbiddenCirclet","forbidden_circlet.lore","forbidden_armor");
     }
 
     public static ItemStack getItem(Plugin plugin) {

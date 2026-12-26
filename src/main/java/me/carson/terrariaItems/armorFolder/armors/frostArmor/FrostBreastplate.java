@@ -20,7 +20,7 @@ import java.util.List;
 public class FrostBreastplate extends Armor {
 
     public FrostBreastplate(Plugin plugin){
-        super(plugin,"frost_breastplate.name","#FF96FF", Material.NETHERITE_CHESTPLATE,"frost_breastplate","frost_armor",EquipmentSlot.CHEST,"FrostBreastplate","frost_breastplate.lore");
+        super(plugin,"frost_breastplate.name","#FF96FF", Material.NETHERITE_CHESTPLATE,"frost_breastplate","frost_armor",EquipmentSlot.CHEST,"FrostBreastplate","frost_breastplate.lore","frost_armor");
     }
 
     public static ItemStack getItem(Plugin plugin) {

@@ -161,7 +161,7 @@ public class CustomZombies extends CustomEnemy implements Listener {
 
     public void spawnFrozenZombie(Zombie zombie){
         zombie.setCustomName(lang.get("enemies","frozen_zombie.name"));
-        //zombie.getPersistentDataContainer().set(key, PersistentDataType.STRING,"FrozenZombie");
+        zombie.getPersistentDataContainer().set(key, PersistentDataType.STRING,"FrozenZombie");
         zombie.setCanPickupItems(false);
         EntityEquipment equipment=zombie.getEquipment();
         equipment.setHelmet(FrozenZombieHat.getItem(plugin));

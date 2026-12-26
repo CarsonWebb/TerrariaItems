@@ -3,6 +3,7 @@ package me.carson.terrariaItems.debuffsFolder;
 import com.google.common.collect.ArrayListMultimap;
 import com.google.common.collect.Multimap;
 import me.carson.terrariaItems.accesoryFolder.AccessoryManager;
+import org.bukkit.NamespacedKey;
 import org.bukkit.Particle;
 import org.bukkit.entity.LivingEntity;
 import org.bukkit.event.EventHandler;
@@ -23,6 +24,7 @@ public abstract class Debuff implements Listener {
     protected final Particle.DustOptions particle;
     private record debuffRecord(Debuff debuff,BukkitTask task) {}
     private final Multimap<LivingEntity, debuffRecord> debuffList= ArrayListMultimap.create();
+    public final NamespacedKey enemyKey;
 
     protected AccessoryManager accessoryManager() {
         return AccessoryManager.getInstance();
@@ -33,6 +35,7 @@ public abstract class Debuff implements Listener {
         this.debuffID=debuffID;
         this.particle = particle;
 
+        enemyKey = new NamespacedKey(plugin, "custom_enemy");
         plugin.getServer().getPluginManager().registerEvents(this, plugin);
     }
 
@@ -42,6 +45,10 @@ public abstract class Debuff implements Listener {
 
     public void spawnParticles(LivingEntity entity){
         entity.getWorld().spawnParticle(Particle.DUST, entity.getEyeLocation(), 30, 0.5, 0.5, 0.5, 0,particle);
+    }
+
+    public void spawnParticles(LivingEntity entity,int count){
+        entity.getWorld().spawnParticle(Particle.DUST, entity.getEyeLocation(), count, 0.5, 0.5, 0.5, 0,particle);
     }
 
     public debuffRecord getRecord(LivingEntity entity,Debuff debuff){

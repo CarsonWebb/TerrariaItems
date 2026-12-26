@@ -4,6 +4,7 @@ import com.github.retrooper.packetevents.PacketEvents;
 import com.google.gson.*;
 import io.github.retrooper.packetevents.factory.spigot.SpigotPacketEventsBuilder;
 import me.carson.terrariaItems.accesoryFolder.AccessoryListeners;
+import me.carson.terrariaItems.armorFolder.Armor;
 import me.carson.terrariaItems.blocksFolder.CustomBlockListeners;
 import me.carson.terrariaItems.blocksFolder.CustomBlockManager;
 import me.carson.terrariaItems.debuffsFolder.Debuff;
@@ -72,6 +73,7 @@ public final class TerrariaItems extends JavaPlugin{
         customRecipeManager.registerAll();
         Bukkit.getPluginManager().registerEvents(new RecipeValidationListener(customRecipeManager), this);
         Bukkit.getPluginManager().registerEvents(new LivingWoodWand(this), this);
+
 
         CustomRecipeDiscoverManager.getInstance().freeze();
 

@@ -20,7 +20,7 @@ import java.util.List;
 public class HallowedLeggings extends Armor {
 
     public HallowedLeggings(Plugin plugin){
-        super(plugin,"hallowed_leggings.name","#FF96FF", Material.NETHERITE_LEGGINGS,"hallowed_leggings","hallowed_armor", EquipmentSlot.LEGS,"HallowedLeggings","hallowed_leggings.lore");
+        super(plugin,"hallowed_leggings.name","#FF96FF", Material.NETHERITE_LEGGINGS,"hallowed_leggings","hallowed_armor", EquipmentSlot.LEGS,"HallowedLeggings","hallowed_leggings.lore","hallowed_armor");
     }
 
     @Override

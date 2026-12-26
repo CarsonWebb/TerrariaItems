@@ -18,16 +18,10 @@ import java.util.ArrayList;
 import java.util.List;
 import java.util.Set;
 
-public class MoltenHelmet extends Armor implements Listener {
-
-    private static final Set<EntityDamageEvent.DamageCause> COUNTERABLE_CAUSES = Set.of(
-            EntityDamageEvent.DamageCause.FIRE_TICK,
-            EntityDamageEvent.DamageCause.CAMPFIRE,
-            EntityDamageEvent.DamageCause.FIRE
-    );
+public class MoltenHelmet extends Armor{
 
     public MoltenHelmet(Plugin plugin){
-        super(plugin,"molten_helmet.name","#FFC896", Material.NETHERITE_HELMET,"molten_helmet","molten_armor", EquipmentSlot.HEAD,"MoltenHelmet","molten_helmet.lore");
+        super(plugin,"molten_helmet.name","#FFC896", Material.NETHERITE_HELMET,"molten_helmet","molten_armor", EquipmentSlot.HEAD,"MoltenHelmet","molten_helmet.lore","molten_armor");
     }
 
     @Override
@@ -38,18 +32,6 @@ public class MoltenHelmet extends Armor implements Listener {
     @Override
     public void deactivateArmorEffect(Player player) {
         playerInstance.subtractCritChance(player.getUniqueId(),0.07);
-    }
-
-    @EventHandler
-    public void onDamage(EntityDamageEvent event) {
-        if (!(event.getEntity() instanceof Player player)) return;
-        PlayerInventory inv = player.getInventory();
-        ItemStack helm =inv.getHelmet();
-        if(COUNTERABLE_CAUSES.contains(event.getCause())){
-            if (hasSetBonus(player)&&isThisItem(helm)){
-                event.setCancelled(true);
-            }
-        }
     }
 
     public static ItemStack getItem(Plugin plugin) {

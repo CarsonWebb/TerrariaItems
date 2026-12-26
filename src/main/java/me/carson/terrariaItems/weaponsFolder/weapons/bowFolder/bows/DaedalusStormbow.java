@@ -52,6 +52,7 @@ public class DaedalusStormbow extends Bow {
         for(int i =0;i<3;i++){
             Arrow arrow=world.spawnArrow(target,new Vector(0,-1,0),2,10);
             arrow.setDamage(5.0);
+            arrow.setShooter(player);
         }
     }
 }

@@ -20,7 +20,7 @@ import java.util.Set;
 public class UmbraphileHood extends Armor implements Listener {
 
     public UmbraphileHood(Plugin plugin){
-        super(plugin,"umbraphile_hood.name","#96FF0A", Material.NETHERITE_HELMET,"umbraphile_hood","umbraphile_armor", EquipmentSlot.HEAD,"UmbraphileHood","umbraphile_hood.lore");
+        super(plugin,"umbraphile_hood.name","#96FF0A", Material.NETHERITE_HELMET,"umbraphile_hood","umbraphile_armor", EquipmentSlot.HEAD,"UmbraphileHood","umbraphile_hood.lore","umbraphile_armor");
     }
 
     @Override

@@ -16,7 +16,7 @@ import org.bukkit.plugin.Plugin;
 public class UmbraphileBoots extends Armor {
 
     public UmbraphileBoots(Plugin plugin){
-        super(plugin,"umbraphile_boots.name","#96FF0A", Material.NETHERITE_BOOTS,"umbraphile_boots","umbraphile_armor", EquipmentSlot.FEET,"UmbraphileBoots","umbraphile_boots.lore");
+        super(plugin,"umbraphile_boots.name","#96FF0A", Material.NETHERITE_BOOTS,"umbraphile_boots","umbraphile_armor", EquipmentSlot.FEET,"UmbraphileBoots","umbraphile_boots.lore","umbraphile_armor");
     }
 
     @Override

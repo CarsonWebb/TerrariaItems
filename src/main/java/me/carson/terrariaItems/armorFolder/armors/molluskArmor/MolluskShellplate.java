@@ -16,7 +16,7 @@ import org.bukkit.plugin.Plugin;
 public class MolluskShellplate extends Armor {
 
     public MolluskShellplate(Plugin plugin){
-        super(plugin,"mollusk_shellplate.name","#FF96FF", Material.NETHERITE_CHESTPLATE,"mollusk_shellplate","mollusk_armor",EquipmentSlot.CHEST,"MolluskShellplate","mollusk_shellplate.lore");
+        super(plugin,"mollusk_shellplate.name","#FF96FF", Material.NETHERITE_CHESTPLATE,"mollusk_shellplate","mollusk_armor",EquipmentSlot.CHEST,"MolluskShellplate","mollusk_shellplate.lore","mollusk_armor");
     }
 
     public static ItemStack getItem(Plugin plugin) {

@@ -23,21 +23,10 @@ import java.util.ArrayList;
 import java.util.List;
 import java.util.Set;
 
-public class HallowedChestplate extends Armor implements Listener {
-
-    private static final Set<EntityDamageEvent.DamageCause> COUNTERABLE_CAUSES = Set.of(
-            EntityDamageEvent.DamageCause.ENTITY_ATTACK,
-            EntityDamageEvent.DamageCause.PROJECTILE,
-            EntityDamageEvent.DamageCause.ENTITY_EXPLOSION,
-            EntityDamageEvent.DamageCause.ENTITY_SWEEP_ATTACK,
-            EntityDamageEvent.DamageCause.LIGHTNING,
-            EntityDamageEvent.DamageCause.MAGIC,
-            EntityDamageEvent.DamageCause.SONIC_BOOM,
-            EntityDamageEvent.DamageCause.DRAGON_BREATH
-    );
+public class HallowedChestplate extends Armor {
 
     public HallowedChestplate(Plugin plugin){
-        super(plugin,"hallowed_chestplate.name","#FF96FF", Material.NETHERITE_CHESTPLATE,"hallowed_chestplate","hallowed_armor", EquipmentSlot.CHEST,"HallowedChestplate","hallowed_chestplate.lore");
+        super(plugin,"hallowed_chestplate.name","#FF96FF", Material.NETHERITE_CHESTPLATE,"hallowed_chestplate","hallowed_armor", EquipmentSlot.CHEST,"HallowedChestplate","hallowed_chestplate.lore","hallowed_armor");
     }
 
     @Override
@@ -60,23 +49,6 @@ public class HallowedChestplate extends Armor implements Listener {
         meta.setEnchantmentGlintOverride(false);
         item.setItemMeta(meta);
         return item;
-    }
-
-    @EventHandler
-    public void onPlayerDamage(EntityDamageByEntityEvent event) {
-        if (!(event.getEntity() instanceof Player player)) return;
-        if(event.getCause() != EntityDamageEvent.DamageCause.ENTITY_ATTACK){return;}
-        PlayerInventory inv = player.getInventory();
-        ItemStack chestplate =inv.getChestplate();
-        if(chestplate==null){return;}
-        if(hasSetBonus(player)&&isThisItem(chestplate)){
-            if(!player.hasCooldown(chestplate)){
-                if (COUNTERABLE_CAUSES.contains(event.getCause())){
-                    player.setCooldown(chestplate,600);
-                    event.setCancelled(true);
-                }
-            }
-        }
     }
 
 }

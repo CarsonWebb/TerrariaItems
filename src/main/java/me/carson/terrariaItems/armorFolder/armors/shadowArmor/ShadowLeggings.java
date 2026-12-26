@@ -14,7 +14,7 @@ import java.util.List;
 public class ShadowLeggings extends Armor {
 
     public ShadowLeggings(Plugin plugin){
-        super(plugin,"shadow_leggings.name","#9696FF", Material.DIAMOND_LEGGINGS,"shadow_leggings","shadow_armor", EquipmentSlot.LEGS,"ShadowLeggings","shadow_leggings.lore");
+        super(plugin,"shadow_leggings.name","#9696FF", Material.DIAMOND_LEGGINGS,"shadow_leggings","shadow_armor", EquipmentSlot.LEGS,"ShadowLeggings","shadow_leggings.lore","shadow_armor");
     }
 
     public static ItemStack getItem(Plugin plugin) {

@@ -16,7 +16,7 @@ import org.bukkit.plugin.Plugin;
 public class UmbraphileLeggings extends Armor {
 
     public UmbraphileLeggings(Plugin plugin){
-        super(plugin,"umbraphile_leggings.name","#96FF0A", Material.NETHERITE_LEGGINGS,"umbraphile_leggings","umbraphile_armor", EquipmentSlot.LEGS,"UmbraphileLeggings","umbraphile_leggings.lore");
+        super(plugin,"umbraphile_leggings.name","#96FF0A", Material.NETHERITE_LEGGINGS,"umbraphile_leggings","umbraphile_armor", EquipmentSlot.LEGS,"UmbraphileLeggings","umbraphile_leggings.lore","umbraphile_armor");
     }
 
     @Override

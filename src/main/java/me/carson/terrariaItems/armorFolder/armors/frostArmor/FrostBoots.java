@@ -20,7 +20,7 @@ import java.util.List;
 public class FrostBoots extends Armor {
 
     public FrostBoots(Plugin plugin){
-        super(plugin,"frost_boots.name","#FF96FF", Material.NETHERITE_BOOTS,"frost_boots","frost_armor",EquipmentSlot.FEET,"FrostBoots","frost_boots.lore");
+        super(plugin,"frost_boots.name","#FF96FF", Material.NETHERITE_BOOTS,"frost_boots","frost_armor",EquipmentSlot.FEET,"FrostBoots","frost_boots.lore","frost_armor");
     }
 
     public static ItemStack getItem(Plugin plugin) {

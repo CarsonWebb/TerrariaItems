@@ -20,21 +20,10 @@ import java.util.ArrayList;
 import java.util.List;
 import java.util.Set;
 
-public class HallowedHelmet extends Armor implements Listener {
-
-    private static final Set<EntityDamageEvent.DamageCause> COUNTERABLE_CAUSES = Set.of(
-            EntityDamageEvent.DamageCause.ENTITY_ATTACK,
-            EntityDamageEvent.DamageCause.PROJECTILE,
-            EntityDamageEvent.DamageCause.ENTITY_EXPLOSION,
-            EntityDamageEvent.DamageCause.ENTITY_SWEEP_ATTACK,
-            EntityDamageEvent.DamageCause.LIGHTNING,
-            EntityDamageEvent.DamageCause.MAGIC,
-            EntityDamageEvent.DamageCause.SONIC_BOOM,
-            EntityDamageEvent.DamageCause.DRAGON_BREATH
-    );
+public class HallowedHelmet extends Armor {
 
     public HallowedHelmet(Plugin plugin){
-        super(plugin,"hallowed_helmet.name","#FF96FF", Material.NETHERITE_HELMET,"hallowed_helmet","hallowed_armor", EquipmentSlot.HEAD,"HallowedHelmet","hallowed_helmet.lore");
+        super(plugin,"hallowed_helmet.name","#FF96FF", Material.NETHERITE_HELMET,"hallowed_helmet","hallowed_armor", EquipmentSlot.HEAD,"HallowedHelmet","hallowed_helmet.lore","hallowed_armor");
     }
 
     @Override

@@ -19,7 +19,7 @@ import java.util.List;
 public class RuneWizardLeggings extends Armor {
 
     public RuneWizardLeggings(Plugin plugin){
-        super(plugin,"unobtainable.name","#FFFFFF", Material.LEATHER_LEGGINGS,"cactus_leggings","rune_wizard_armor", EquipmentSlot.LEGS,"RuneWizardLeggings","unobtainable.lore");
+        super(plugin,"unobtainable.name","#FFFFFF", Material.LEATHER_LEGGINGS,"cactus_leggings","rune_wizard_armor", EquipmentSlot.LEGS,"RuneWizardLeggings","unobtainable.lore","unobtainable");
     }
 
     @Override

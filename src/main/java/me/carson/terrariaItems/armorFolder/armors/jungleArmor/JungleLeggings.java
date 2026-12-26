@@ -14,7 +14,7 @@ import java.util.List;
 public class JungleLeggings extends Armor {
 
     public JungleLeggings(Plugin plugin){
-        super(plugin,"jungle_leggings.name","#FFC896", Material.IRON_LEGGINGS,"jungle_leggings","jungle_armor",EquipmentSlot.LEGS,"JungleLeggings","jungle_leggings.lore");
+        super(plugin,"jungle_leggings.name","#FFC896", Material.IRON_LEGGINGS,"jungle_leggings","jungle_armor",EquipmentSlot.LEGS,"JungleLeggings","jungle_leggings.lore","jungle_armor");
     }
 
     public static ItemStack getItem(Plugin plugin) {

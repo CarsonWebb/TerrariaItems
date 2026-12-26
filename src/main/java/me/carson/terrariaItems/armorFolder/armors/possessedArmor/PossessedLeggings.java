@@ -14,7 +14,7 @@ import java.util.List;
 public class PossessedLeggings extends Armor {
 
     public PossessedLeggings(Plugin plugin){
-        super(plugin,"unobtainable.name","#FFFFFF", Material.IRON_LEGGINGS,"shadow_leggings","possessed_armor", EquipmentSlot.LEGS,"PossessedLeggings","unobtainable.lore");
+        super(plugin,"unobtainable.name","#FFFFFF", Material.IRON_LEGGINGS,"shadow_leggings","possessed_armor", EquipmentSlot.LEGS,"PossessedLeggings","unobtainable.lore","unobtainable");
     }
 
     @Override

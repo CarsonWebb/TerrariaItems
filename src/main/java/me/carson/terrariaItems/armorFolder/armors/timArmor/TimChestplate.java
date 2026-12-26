@@ -19,7 +19,7 @@ import java.util.List;
 public class TimChestplate extends Armor {
 
     public TimChestplate(Plugin plugin){
-        super(plugin,"unobtainable.name","#FFFFFF", Material.LEATHER_CHESTPLATE,"cactus_chestplate","tim_armor", EquipmentSlot.CHEST,"TimChestplate","unobtainable.lore");
+        super(plugin,"unobtainable.name","#FFFFFF", Material.LEATHER_CHESTPLATE,"cactus_chestplate","tim_armor", EquipmentSlot.CHEST,"TimChestplate","unobtainable.lore","unobtainable");
     }
 
     @Override

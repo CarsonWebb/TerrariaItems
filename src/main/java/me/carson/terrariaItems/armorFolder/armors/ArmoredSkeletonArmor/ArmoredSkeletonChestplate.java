@@ -10,7 +10,7 @@ import org.bukkit.plugin.Plugin;
 public class ArmoredSkeletonChestplate extends Armor {
 
     public ArmoredSkeletonChestplate(Plugin plugin){
-        super(plugin,"unobtainable.name","#FFFFFF", Material.NETHERITE_CHESTPLATE,"cactus_chestplate","armored_skeleton_armor", EquipmentSlot.CHEST,"ArmoredSkeletonChestplate","unobtainable.lore");
+        super(plugin,"unobtainable.name","#FFFFFF", Material.NETHERITE_CHESTPLATE,"cactus_chestplate","armored_skeleton_armor", EquipmentSlot.CHEST,"ArmoredSkeletonChestplate","unobtainable.lore","unobtainable");
     }
 
     @Override

@@ -19,7 +19,7 @@ import java.util.List;
 public class FrostElytra extends Armor {
 
     public FrostElytra(Plugin plugin){
-        super(plugin,"frost_elytra.name","#FF96FF", Material.ELYTRA,"frost_elytra_sprite","frost_elytra_armor", EquipmentSlot.CHEST,"FrostElytra","frost_elytra.lore");
+        super(plugin,"frost_elytra.name","#FF96FF", Material.ELYTRA,"frost_elytra_sprite","frost_elytra_armor", EquipmentSlot.CHEST,"FrostElytra","frost_elytra.lore","frost_armor");
     }
 
     public static ItemStack getItem(Plugin plugin) {

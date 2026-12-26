@@ -16,7 +16,7 @@ import org.bukkit.plugin.Plugin;
 public class UmbraphileElytra extends Armor {
 
     public UmbraphileElytra(Plugin plugin){
-        super(plugin,"umbraphile_elytra.name","#96FF0A", Material.ELYTRA,"umbraphile_elytra_sprite","umbraphile_elytra_armor", EquipmentSlot.CHEST,"UmbraphileElytra","umbraphile_elytra.lore");
+        super(plugin,"umbraphile_elytra.name","#96FF0A", Material.ELYTRA,"umbraphile_elytra_sprite","umbraphile_elytra_armor", EquipmentSlot.CHEST,"UmbraphileElytra","umbraphile_elytra.lore","umbraphile_armor");
     }
 
     public static ItemStack getItem(Plugin plugin) {

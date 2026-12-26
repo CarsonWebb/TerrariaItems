@@ -14,7 +14,7 @@ import java.util.List;
 public class NecroLeggings extends Armor {
 
     public NecroLeggings(Plugin plugin){
-        super(plugin,"necro_leggings.name","#96FF96", Material.DIAMOND_LEGGINGS,"necro_leggings","necro_armor",EquipmentSlot.LEGS,"NecroLeggings","necro_leggings.lore");
+        super(plugin,"necro_leggings.name","#96FF96", Material.DIAMOND_LEGGINGS,"necro_leggings","necro_armor",EquipmentSlot.LEGS,"NecroLeggings","necro_leggings.lore","necro_armor");
     }
 
     public static ItemStack getItem(Plugin plugin) {

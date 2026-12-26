@@ -16,7 +16,7 @@ import java.util.List;
 public class ForbiddenLeggings extends Armor {
 
     public ForbiddenLeggings(Plugin plugin){
-        super(plugin,"forbidden_leggings.name","#FF96FF", Material.NETHERITE_LEGGINGS,"forbidden_leggings","forbidden_armor",EquipmentSlot.LEGS,"ForbiddenLeggings","forbidden_leggings.lore");
+        super(plugin,"forbidden_leggings.name","#FF96FF", Material.NETHERITE_LEGGINGS,"forbidden_leggings","forbidden_armor",EquipmentSlot.LEGS,"ForbiddenLeggings","forbidden_leggings.lore","forbidden_armor");
     }
 
     public static ItemStack getItem(Plugin plugin) {

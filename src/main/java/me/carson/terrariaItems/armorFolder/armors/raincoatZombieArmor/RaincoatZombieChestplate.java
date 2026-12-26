@@ -19,7 +19,7 @@ import java.util.List;
 public class RaincoatZombieChestplate extends Armor {
 
     public RaincoatZombieChestplate(Plugin plugin){
-        super(plugin,"unobtainable.name","#FFFFFF", Material.LEATHER_CHESTPLATE,"cactus_chestplate","raincoat_zombie_armor", EquipmentSlot.CHEST,"RaincoatZombieChestplate","unobtainable.lore");
+        super(plugin,"unobtainable.name","#FFFFFF", Material.LEATHER_CHESTPLATE,"cactus_chestplate","raincoat_zombie_armor", EquipmentSlot.CHEST,"RaincoatZombieChestplate","unobtainable.lore","unobtainable");
     }
 
     @Override

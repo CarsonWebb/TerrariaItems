@@ -22,10 +22,10 @@ import org.bukkit.plugin.Plugin;
 import java.util.ArrayList;
 import java.util.List;
 
-public class CactusHelmet extends Armor implements Listener {
+public class CactusHelmet extends Armor {
 
     public CactusHelmet(Plugin plugin){
-        super(plugin,"cactus_helmet.name","#FFFFFF", Material.LEATHER_HELMET,"cactus_helmet","cactus_armor", EquipmentSlot.HEAD,"CactusHelmet","cactus_helmet.lore");
+        super(plugin,"cactus_helmet.name","#FFFFFF", Material.LEATHER_HELMET,"cactus_helmet","cactus_armor", EquipmentSlot.HEAD,"CactusHelmet","cactus_helmet.lore","cactus_armor");
     }
 
     @Override
@@ -42,18 +42,6 @@ public class CactusHelmet extends Armor implements Listener {
         meta.addAttributeModifier(Attribute.ARMOR,new AttributeModifier(new NamespacedKey(plugin,"cactus_helmet_armor"),1.0, AttributeModifier.Operation.ADD_NUMBER, EquipmentSlotGroup.HEAD));
         item.setItemMeta(meta);
         return item;
-    }
-
-    @EventHandler
-    public void onPlayerDamage(EntityDamageByEntityEvent event) {
-        if(!(event.getDamager() instanceof LivingEntity entity)){return;}
-        if (!(event.getEntity() instanceof Player player)) return;
-        if(event.getCause() != EntityDamageEvent.DamageCause.ENTITY_ATTACK){return;}
-        PlayerInventory inv = player.getInventory();
-        ItemStack helm =inv.getHelmet();
-        if(hasSetBonus(player)&&isThisItem(helm)){
-            entity.damage(5,player);
-        }
     }
 
 }

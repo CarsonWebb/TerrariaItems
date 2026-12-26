@@ -19,7 +19,7 @@ import java.util.List;
 public class TimLeggings extends Armor {
 
     public TimLeggings(Plugin plugin){
-        super(plugin,"unobtainable.name","#FFFFFF", Material.LEATHER_LEGGINGS,"cactus_leggings","tim_armor", EquipmentSlot.LEGS,"TimLeggings","unobtainable.lore");
+        super(plugin,"unobtainable.name","#FFFFFF", Material.LEATHER_LEGGINGS,"cactus_leggings","tim_armor", EquipmentSlot.LEGS,"TimLeggings","unobtainable.lore","unobtainable");
     }
 
     @Override

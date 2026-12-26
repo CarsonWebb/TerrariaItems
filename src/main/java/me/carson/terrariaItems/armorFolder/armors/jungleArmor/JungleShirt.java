@@ -14,7 +14,7 @@ import java.util.List;
 public class JungleShirt extends Armor {
 
     public JungleShirt(Plugin plugin){
-        super(plugin,"jungle_shirt.name","#FFC896", Material.IRON_CHESTPLATE,"jungle_shirt","jungle_armor",EquipmentSlot.CHEST,"JungleShirt","jungle_shirt.lore");
+        super(plugin,"jungle_shirt.name","#FFC896", Material.IRON_CHESTPLATE,"jungle_shirt","jungle_armor",EquipmentSlot.CHEST,"JungleShirt","jungle_shirt.lore","jungle_armor");
     }
 
     public static ItemStack getItem(Plugin plugin) {

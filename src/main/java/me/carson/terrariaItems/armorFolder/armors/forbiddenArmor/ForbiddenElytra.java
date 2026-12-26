@@ -19,7 +19,7 @@ import java.util.List;
 public class ForbiddenElytra extends Armor {
 
     public ForbiddenElytra(Plugin plugin){
-        super(plugin,"forbidden_elytra.name","#FF96FF", Material.ELYTRA,"forbidden_elytra_sprite","forbidden_elytra_armor", EquipmentSlot.CHEST,"ForbiddenElytra","forbidden_elytra.lore");
+        super(plugin,"forbidden_elytra.name","#FF96FF", Material.ELYTRA,"forbidden_elytra_sprite","forbidden_elytra_armor", EquipmentSlot.CHEST,"ForbiddenElytra","forbidden_elytra.lore","forbidden_armor");
     }
 
     public static ItemStack getItem(Plugin plugin) {

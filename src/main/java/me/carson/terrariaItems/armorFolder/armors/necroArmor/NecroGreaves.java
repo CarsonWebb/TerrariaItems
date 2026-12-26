@@ -14,7 +14,7 @@ import java.util.List;
 public class NecroGreaves extends Armor {
 
     public NecroGreaves(Plugin plugin){
-        super(plugin,"necro_greaves.name","#96FF96", Material.DIAMOND_BOOTS,"necro_greaves","necro_armor",EquipmentSlot.FEET,"NecroGreaves","necro_greaves.lore");
+        super(plugin,"necro_greaves.name","#96FF96", Material.DIAMOND_BOOTS,"necro_greaves","necro_armor",EquipmentSlot.FEET,"NecroGreaves","necro_greaves.lore","necro_armor");
     }
 
     public static ItemStack getItem(Plugin plugin) {

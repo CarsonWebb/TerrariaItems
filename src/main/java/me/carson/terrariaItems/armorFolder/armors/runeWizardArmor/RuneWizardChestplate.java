@@ -19,7 +19,7 @@ import java.util.List;
 public class RuneWizardChestplate extends Armor {
 
     public RuneWizardChestplate(Plugin plugin){
-        super(plugin,"unobtainable.name","#FFFFFF", Material.LEATHER_CHESTPLATE,"cactus_chestplate","rune_wizard_armor", EquipmentSlot.CHEST,"RuneWizardChestplate","unobtainable.lore");
+        super(plugin,"unobtainable.name","#FFFFFF", Material.LEATHER_CHESTPLATE,"cactus_chestplate","rune_wizard_armor", EquipmentSlot.CHEST,"RuneWizardChestplate","unobtainable.lore","unobtainable");
     }
 
     @Override

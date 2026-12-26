@@ -16,7 +16,7 @@ import java.util.List;
 public class ShadowHelmet extends Armor {
 
     public ShadowHelmet(Plugin plugin){
-        super(plugin,"shadow_helmet.name","#9696FF", Material.DIAMOND_HELMET,"shadow_helmet","shadow_armor", EquipmentSlot.HEAD,"ShadowHelmet","shadow_helmet.lore");
+        super(plugin,"shadow_helmet.name","#9696FF", Material.DIAMOND_HELMET,"shadow_helmet","shadow_armor", EquipmentSlot.HEAD,"ShadowHelmet","shadow_helmet.lore","shadow_armor");
     }
 
     public static ItemStack getItem(Plugin plugin) {

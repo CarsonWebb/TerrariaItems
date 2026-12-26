@@ -20,7 +20,7 @@ import java.util.List;
 public class MoltenBoots extends Armor {
 
     public MoltenBoots(Plugin plugin){
-        super(plugin,"molten_boots.name","#FFC896", Material.NETHERITE_BOOTS,"molten_boots","molten_armor", EquipmentSlot.FEET,"MoltenBoots","molten_boots.lore");
+        super(plugin,"molten_boots.name","#FFC896", Material.NETHERITE_BOOTS,"molten_boots","molten_armor", EquipmentSlot.FEET,"MoltenBoots","molten_boots.lore","molten_armor");
     }
 
     public static ItemStack getItem(Plugin plugin) {

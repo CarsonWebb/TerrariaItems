@@ -19,7 +19,7 @@ import java.util.List;
 public class CactusBoots extends Armor {
 
     public CactusBoots(Plugin plugin){
-        super(plugin,"cactus_boots.name","#FFFFFF", Material.LEATHER_BOOTS,"cactus_boots","cactus_armor", EquipmentSlot.FEET,"CactusBoots","cactus_boots.lore");
+        super(plugin,"cactus_boots.name","#FFFFFF", Material.LEATHER_BOOTS,"cactus_boots","cactus_armor", EquipmentSlot.FEET,"CactusBoots","cactus_boots.lore","cactus_armor");
     }
 
     @Override

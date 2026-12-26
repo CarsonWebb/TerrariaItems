@@ -19,7 +19,7 @@ import java.util.List;
 public class UndeadMinerChestplate extends Armor {
 
     public UndeadMinerChestplate(Plugin plugin){
-        super(plugin,"unobtainable.name","#FFFFFF", Material.LEATHER_CHESTPLATE,"cactus_chestplate","undead_miner_armor", EquipmentSlot.CHEST,"UndeadMinerChestplate","unobtainable.lore");
+        super(plugin,"unobtainable.name","#FFFFFF", Material.LEATHER_CHESTPLATE,"cactus_chestplate","undead_miner_armor", EquipmentSlot.CHEST,"UndeadMinerChestplate","unobtainable.lore","unobtainable");
     }
 
     @Override

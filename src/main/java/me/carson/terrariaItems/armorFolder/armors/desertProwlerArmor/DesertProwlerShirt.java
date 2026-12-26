@@ -10,7 +10,7 @@ import org.bukkit.plugin.Plugin;
 public class DesertProwlerShirt extends Armor {
 
     public DesertProwlerShirt(Plugin plugin){
-        super(plugin,"desert_prowler_shirt.name","#9696FF", Material.DIAMOND_CHESTPLATE,"desert_prowler_shirt","desert_prowler_armor",EquipmentSlot.CHEST,"DesertProwlerShirt","desert_prowler_shirt.lore");
+        super(plugin,"desert_prowler_shirt.name","#9696FF", Material.DIAMOND_CHESTPLATE,"desert_prowler_shirt","desert_prowler_armor",EquipmentSlot.CHEST,"DesertProwlerShirt","desert_prowler_shirt.lore","desert_prowler_armor");
     }
 
     public static ItemStack getItem(Plugin plugin) {

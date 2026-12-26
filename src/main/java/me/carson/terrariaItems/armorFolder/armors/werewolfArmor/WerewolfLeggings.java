@@ -19,7 +19,7 @@ import java.util.List;
 public class WerewolfLeggings extends Armor {
 
     public WerewolfLeggings(Plugin plugin){
-        super(plugin,"unobtainable.name","#FFFFFF", Material.LEATHER_LEGGINGS,"cactus_chestplate","werewolf_armor", EquipmentSlot.LEGS,"WerewolfLeggings","unobtainable.lore");
+        super(plugin,"unobtainable.name","#FFFFFF", Material.LEATHER_LEGGINGS,"cactus_chestplate","werewolf_armor", EquipmentSlot.LEGS,"WerewolfLeggings","unobtainable.lore","unobtainable");
     }
 
     @Override
